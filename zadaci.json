@@ -997,5 +997,32 @@
   "imgs": [
    "slike/k22-5.png"
   ]
+ },
+ {
+  "id": "k22-1-isp",
+  "group": "ispravka-k22-1",
+  "created": 1797958159932,
+  "title": "Ispravka: 1. y = tg (1 − eˣ)/(1 + eˣ), без u",
+  "lines": [
+   "y = tg (1 − eˣ)/(1 + eˣ)",
+   "y' = 1/cos²(…) · (…)'",
+   "y' = 1/cos²(…) · ((1 − eˣ)' · (1 + eˣ) − (1 − eˣ) · (1 + eˣ)')/(1 + eˣ)²",
+   "y' = 1/cos²(…) · (−eˣ (1 + eˣ) − (1 − eˣ) eˣ)/(1 + eˣ)²",
+   "y' = 1/cos²(…) · (−eˣ − e²ˣ − eˣ + e²ˣ)/(1 + eˣ)²",
+   "y' = 1/cos²(…) · (−2eˣ)/(1 + eˣ)²",
+   "y' = −2eˣ/((1 + eˣ)² · cos²(1 − eˣ)/(1 + eˣ))"
+  ],
+  "say": [
+   "Ispravka za zadatak jedan, bez onog reda sa u. Jedan. Odrediti prvi izvod. Ipsilon je jednako tangens od jedan minus e na iks kroz jedan plus e na iks.",
+   "Ipsilon prim je jednako jedan kroz kosinus na kvadrat od jedan minus e na iks kroz jedan plus e na iks, puta zagrada jedan minus e na iks kroz jedan plus e na iks, zatvorena zagrada, prim.",
+   "Ipsilon prim je jednako jedan kroz kosinus na kvadrat od toga, puta razlomak. Gore: zagrada jedan minus e na iks, zatvorena zagrada, prim, puta zagrada jedan plus e na iks, zatvorena zagrada, minus zagrada jedan minus e na iks, zatvorena zagrada, puta zagrada jedan plus e na iks, zatvorena zagrada, prim. Dole: zagrada jedan plus e na iks, zatvorena zagrada, na kvadrat.",
+   "Gore sada: minus e na iks puta zagrada jedan plus e na iks, zatvorena zagrada, minus zagrada jedan minus e na iks, zatvorena zagrada, puta e na iks. Dole isto.",
+   "Pomnoži: gore minus e na iks, minus e na dva iks, minus e na iks, plus e na dva iks. E na dva iks se skraćuje, precrtaj ih.",
+   "Ipsilon prim je jednako jedan kroz kosinus na kvadrat od toga, puta minus dva e na iks kroz zagrada jedan plus e na iks, zatvorena zagrada, na kvadrat.",
+   "Uokviri: ipsilon prim je jednako, gore minus dva e na iks, dole zagrada jedan plus e na iks, zatvorena zagrada, na kvadrat, puta kosinus na kvadrat od jedan minus e na iks kroz jedan plus e na iks."
+  ],
+  "imgs": [
+   "slike/k22-1-ispravka.png"
+  ]
  }
 ]
