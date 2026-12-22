@@ -415,5 +415,131 @@
    "slike/2026-12-22-x1na3-x2na2-konv.png"
   ],
   "group": "x1na3-x2na2"
+ },
+ {
+  "id": "lekcija-tablica-znakova-1",
+  "group": "lekcija-tablica-znakova",
+  "kind": "lesson",
+  "created": 1797948515774,
+  "groupTitle": "Како да научиш монотоност и конвексност",
+  "title": "Како да научиш монотоност и конвексност",
+  "sections": [
+   {
+    "title": "Рецепт: монотоност и конвексност",
+    "img": "slike/lekcija-1-recept.png",
+    "lines": [
+     "Увек истим редом, корак по корак.",
+     "1. домен (имениоц ≠ 0 , ln: > 0 , √ ≥ 0)",
+     "2. y' за монотоност, или y'' за конвексност",
+     "3. нуле: бројилац = 0 , имениоц = 0",
+     "4. таблица знакова",
+     "5. интервали из последњег реда",
+     "6. екстрем / превојна тачка, само ако је у домену",
+     "y' : + → ↗ расте , − → ↘ опада",
+     "y'' : + → ∪ конвексна , − → ∩ конкавна",
+     "↘ ↗ = Min , ↗ ↘ = Max , ∪ ∩ или ∩ ∪ = P",
+     "y вредност увек из ПОЧЕТНЕ функције: y(x₀)"
+    ],
+    "say": [
+     "Uvek istim redom, korak po korak.",
+     "Jedan: domen. Imenilac različit od nule, ono pod logaritmom veće od nule, ono pod korenom veće ili jednako nuli.",
+     "Dva: prvi izvod, ipsilon prim, za monotonost. Ili drugi izvod, ipsilon sekund, za konveksnost. Drugi izvod je izvod od prvog izvoda.",
+     "Tri: nule. Brojilac izjednačiš sa nulom, i imenilac izjednačiš sa nulom.",
+     "Četiri: tablica znakova. Kako se crta, slušaš u drugom delu.",
+     "Pet: intervale čitaš iz poslednjeg reda tablice.",
+     "Šest: ekstrem ili prevojna tačka, ali samo ako je ta tačka u domenu.",
+     "Kod prvog izvoda: plus znači da funkcija raste, crtaš strelicu nagore. Minus znači da opada, crtaš strelicu nadole.",
+     "Kod drugog izvoda: plus znači konveksna, piši U, kao čaša. Minus znači konkavna, piši obrnuto U, kao brdo.",
+     "Strelica nadole pa nagore je minimum. Strelica nagore pa nadole je maksimum. Kad se U menja u obrnuto U ili obrnuto, to je prevojna tačka P.",
+     "Ipsilon vrednost tačke uvek računaš iz početne funkcije, ne iz izvoda."
+    ]
+   },
+   {
+    "title": "Како се црта таблица знакова",
+    "img": "slike/lekcija-2-tablica-znakova.png",
+    "lines": [
+     "1) лево испиши сваки чинилац, испод њега нулу",
+     "2) десно црта, на њу знаке; кроз нулу усправна линија",
+     "линеарни ax + b: ДЕСНО од нуле је знак од a",
+     "−10x − 15 = 0 , x = −3/2 | + + + | −3/2 | − − −",
+     "x − 1 = 0 , x = 1 | − − − | 1 | + + +",
+     "(…)² , eˣ , √… , број > 0 : свуда +",
+     "квадратни ax² + bx + c: парабола , + ван нула , − између",
+     "3) последњи ред: помножи знакове у колони (− · − = +)",
+     "4) део ван домена прешрафирај и не гледај",
+     "5) испод: ↗ ↘ за y' , ∪ ∩ за y''",
+     "провера: x = −5: −10·(−5) − 15 = 35 > 0 ✓"
+    ],
+    "say": [
+     "Prvo: levo piši svaki činilac, i gore iz brojioca i dole iz imenioca. Ispod njega piši njegovu nulu.",
+     "Drugo: pored toga crtaj dugu crtu i na nju piši znake. Kroz svaku nulu povuci uspravnu liniju.",
+     "Trik za izraz a iks plus b: desno od nule je znak broja ispred iksa. Levo je suprotan znak.",
+     "Primer. Piši: minus deset iks minus petnaest jednako nula. Ispod piši: iks jednako minus tri polovine. Ispred iksa je minus deset, pa je desno minus. Na crtu piši plus, plus, plus do minus tri polovine, a posle minus, minus, minus.",
+     "Drugi primer. Piši: iks minus jedan jednako nula, ispod iks jednako jedan. Ispred iksa je plus jedan, pa je desno plus. Na crtu piši minus, minus, minus do jedan, a posle plus, plus, plus.",
+     "Zagrada na kvadrat, e na iks, koren i pozitivan broj su svuda plus. Na crtu piši samo plus, plus, plus.",
+     "Kvadratni izraz crtaš kao parabolu. Kad je ispred iks na kvadrat plus: levo od prve nule plus, između nula minus, desno od druge nule plus.",
+     "Treće: ispod crtaj poslednju crtu. U svakoj koloni pomnoži znakove odozgo. Minus puta minus je plus.",
+     "Četvrto: deo koji nije u domenu precrtaj i ne gledaj ga.",
+     "Peto: ispod poslednje crte crtaj strelice nagore ili nadole za prvi izvod, ili piši U i obrnuto U za drugi izvod.",
+     "Provera: ubaci neki broj. Za iks minus pet: minus deset puta minus pet, minus petnaest, je trideset pet. To je plus, znači levo je stvarno plus."
+    ]
+   },
+   {
+    "title": "Пример корак по корак",
+    "img": "slike/lekcija-3-primer-korak-po-korak.png",
+    "lines": [
+     "y = ln ((x − 1)/(x + 4)) — конвексност",
+     "① D_f : x ∈ (−∞, −4) ∪ (1, +∞)",
+     "② y' = 5/((x − 1)(x + 4)) = 5/(x² + 3x − 4)",
+     "③ y'' = (5' · (x² + 3x − 4) − 5 · (x² + 3x − 4)')/(x² + 3x − 4)²",
+     "y'' = (0 − 5 (2x + 3))/(x² + 3x − 4)² = (−10x − 15)/(x² + 3x − 4)²",
+     "④ −10x − 15 = 0 → x = −3/2 ; имениоц: x = −4 , x = 1",
+     "⑤ таблица",
+     "−3/2 је између −4 и 1 → ван домена",
+     "⑥ y ∪ : x ∈ (−∞, −4) , y ∩ : x ∈ (1, +∞)",
+     "⑦ нема превојних тачака"
+    ],
+    "say": [
+     "Primer: ipsilon jednako logaritam od iks minus jedan kroz iks plus četiri. Tražimo konveksnost.",
+     "Korak jedan: domen. Iks minus jedan kroz iks plus četiri mora biti veće od nule. Domen je od minus beskonačno do minus četiri, unija od jedan do plus beskonačno.",
+     "Korak dva: ipsilon prim jednako pet kroz zagrada iks minus jedan, zatvorena zagrada, puta zagrada iks plus četiri, zatvorena zagrada. Kad pomnožiš dole: pet kroz iks na kvadrat plus tri iks minus četiri.",
+     "Korak tri: ipsilon sekund po pravilu za količnik. Gore je pet prim puta zagrada iks na kvadrat plus tri iks minus četiri, zatvorena zagrada, minus pet puta zagrada iks na kvadrat plus tri iks minus četiri, zatvorena zagrada, prim. Dole je zagrada iks na kvadrat plus tri iks minus četiri, zatvorena zagrada, na kvadrat.",
+     "Pet prim je nula, pa gore ostaje minus pet puta zagrada dva iks plus tri, zatvorena zagrada. Ipsilon sekund jednako minus deset iks minus petnaest, kroz zagrada iks na kvadrat plus tri iks minus četiri, zatvorena zagrada, na kvadrat.",
+     "Korak četiri: nule. Minus deset iks minus petnaest jednako nula, iks jednako minus tri polovine. Imenilac je nula za iks minus četiri i iks jedan.",
+     "Korak pet: tablica. Piši: minus deset iks minus petnaest jednako nula, ispod iks jednako minus tri polovine. Pored crtaj crtu: plus, plus, plus do minus tri polovine, posle minus, minus, minus. Ispod piši: zagrada iks na kvadrat plus tri iks minus četiri, zatvorena zagrada, na kvadrat. Pored crtaj crtu: plus, plus, plus, plus. Ispod crtaj poslednju crtu, obeleži minus četiri i jedan, levo piši plus, desno minus, a deo od minus četiri do jedan precrtaj.",
+     "Minus tri polovine je između minus četiri i jedan, a to nije u domenu. Zato taj deo ne gledamo.",
+     "Korak šest: od minus beskonačno do minus četiri piši U, funkcija je konveksna. Od jedan do plus beskonačno piši obrnuto U, funkcija je konkavna.",
+     "Korak sedam: nema prevojnih tačaka, jer jedina nula drugog izvoda nije u domenu."
+    ]
+   },
+   {
+    "title": "Честе грешке и како да вежбаш",
+    "img": "slike/lekcija-4-greske-i-vezba.png",
+    "lines": [
+     "✗ заборавиш домен",
+     "✗ превојна / екстрем ван домена → НЕ ВАЖИ",
+     "✗ знак линеарног наопако → гледај знак испред x",
+     "✗ y вредност из y' уместо из почетне функције",
+     "✗ у количнику: f' · g − f · g'",
+     "1. прекриј решење, уради сам по рецепту",
+     "2. после сваког корака упореди",
+     "3. таблицу провери убацивањем броја",
+     "4. исти задатак сутра поново, без гледања",
+     "5. кад иде без грешке → следећи тип"
+    ],
+    "say": [
+     "Greška: zaboraviš domen, pa uhvatiš tačku koja ne postoji.",
+     "Greška: prevojna tačka ili ekstrem van domena. To ne važi.",
+     "Greška: znaci linearnog izraza naopako. Gledaj znak ispred iksa, on je desno od nule.",
+     "Greška: ipsilon vrednost računaš iz izvoda. Mora iz početne funkcije.",
+     "Greška u pravilu za količnik: gore je ef prim puta ge, minus ef puta ge prim. Prvo minus, pa redosled.",
+     "Vežbanje. Jedan: prekrij rešenje i uradi zadatak sam, po receptu iz prvog dela.",
+     "Dva: posle svakog koraka uporedi sa rešenjem.",
+     "Tri: tablicu proveri tako što ubaciš jedan broj iz svakog intervala.",
+     "Četiri: isti zadatak uradi sutra ponovo, bez gledanja.",
+     "Pet: kad ide bez greške, pređi na sledeći tip zadatka, sa e na iks, korenom ili logaritmom."
+    ]
+   }
+  ]
  }
 ]
