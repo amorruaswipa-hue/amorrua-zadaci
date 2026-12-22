@@ -32,5 +32,73 @@
   "imgs": [
    "slike/2v-ln.png"
   ]
+ },
+ {
+  "id": "2026-12-22-test-1a",
+  "created": 1797937923927,
+  "title": "1. а) y = ln((x − 1)/(x + 4))",
+  "lines": [
+   "1. а) y = ln ((x − 1)/(x + 4))",
+   "(x − 1)/(x + 4) > 0 ∧ x + 4 ≠ 0",
+   "D_f : x ∈ (−∞, −4) ∪ (1, +∞)",
+   "y' = 1/((x − 1)/(x + 4)) · ((x − 1)/(x + 4))'",
+   "y' = (x + 4)/(x − 1) · ((x − 1)'(x + 4) − (x − 1)(x + 4)')/(x + 4)²",
+   "y' = (x + 4)/(x − 1) · (1 · (x + 4) − (x − 1) · 1)/(x + 4)²",
+   "y' = 5/((x − 1)(x + 4))",
+   "y' ≠ 0 нигде, −4 и 1 нису у домену",
+   "y ↗ : x ∈ (−∞, −4) ∪ (1, +∞)",
+   "нема екстремних вредности"
+  ],
+  "say": [
+   "Zadatak jedan a. Ipsilon jednako logaritam od iks minus jedan kroz iks plus četiri.",
+   "Uslov: iks minus jedan kroz iks plus četiri mora biti veće od nule, i iks plus četiri različito od nule.",
+   "Domen: iks pripada od minus beskonačno do minus četiri, unija od jedan do plus beskonačno.",
+   "Ipsilon prim jednako jedan kroz razlomak iks minus jedan kroz iks plus četiri, puta izvod tog razlomka.",
+   "Ipsilon prim jednako iks plus četiri kroz iks minus jedan, puta: izvod od iks minus jedan puta iks plus četiri, minus iks minus jedan puta izvod od iks plus četiri, sve kroz iks plus četiri na kvadrat.",
+   "Ipsilon prim jednako iks plus četiri kroz iks minus jedan, puta: jedan puta iks plus četiri, minus iks minus jedan puta jedan, kroz iks plus četiri na kvadrat.",
+   "Kad se skrati, ipsilon prim jednako pet kroz zagrada iks minus jedan, puta zagrada iks plus četiri.",
+   "Prvi izvod nigde nije nula, jer je gore pet, a minus četiri i jedan nisu u domenu.",
+   "Funkcija raste za iks od minus beskonačno do minus četiri, unija od jedan do plus beskonačno.",
+   "Nema ekstremnih vrednosti."
+  ],
+  "imgs": [
+   "slike/2026-12-22-test-1a.png"
+  ]
+ },
+ {
+  "id": "2026-12-22-test-1b",
+  "created": 1797937923928,
+  "title": "1. б) y = eˣ/(x − 2)",
+  "lines": [
+   "1. б) y = eˣ/(x − 2)",
+   "x − 2 ≠ 0 , x ≠ 2",
+   "D_f : x ∈ (−∞, 2) ∪ (2, +∞)",
+   "y' = ((eˣ)' · (x − 2) − eˣ · (x − 2)')/(x − 2)²",
+   "y' = (eˣ · (x − 2) − eˣ · 1)/(x − 2)²",
+   "y' = eˣ (x − 2 − 1)/(x − 2)²",
+   "y' = eˣ (x − 3)/(x − 2)²",
+   "x − 3 = 0 , x = 3",
+   "y ↗ : x ∈ (3, +∞)",
+   "y ↘ : x ∈ (−∞, 2) ∪ (2, 3)",
+   "y(3) = e³/(3 − 2) = e³",
+   "Min (3, e³)"
+  ],
+  "say": [
+   "Zadatak jedan b. Ipsilon jednako e na iks, kroz iks minus dva.",
+   "Iks minus dva različito od nule, pa je iks različito od dva.",
+   "Domen: iks pripada od minus beskonačno do dva, unija od dva do plus beskonačno.",
+   "Ipsilon prim jednako: izvod od e na iks puta iks minus dva, minus e na iks puta izvod od iks minus dva, sve kroz iks minus dva na kvadrat.",
+   "Ipsilon prim jednako: e na iks puta iks minus dva, minus e na iks puta jedan, kroz iks minus dva na kvadrat.",
+   "Izvučemo e na iks: ipsilon prim jednako e na iks puta zagrada iks minus dva minus jedan, kroz iks minus dva na kvadrat.",
+   "Ipsilon prim jednako e na iks puta zagrada iks minus tri, kroz iks minus dva na kvadrat.",
+   "Iks minus tri jednako nula, pa je iks jednako tri.",
+   "Funkcija raste za iks od tri do plus beskonačno.",
+   "Funkcija opada za iks od minus beskonačno do dva, unija od dva do tri.",
+   "Ipsilon od tri jednako e na treći kroz tri minus dva, a to je e na treći.",
+   "Minimum je u tački iks tri, ipsilon e na treći."
+  ],
+  "imgs": [
+   "slike/2026-12-22-test-1b.png"
+  ]
  }
 ]
