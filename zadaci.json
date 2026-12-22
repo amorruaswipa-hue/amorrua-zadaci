@@ -1,0 +1,36 @@
+[
+ {
+  "id": "2v-ln",
+  "created": 1797937293843,
+  "title": "2. в) y = ln(x² + 6x)",
+  "lines": [
+   "2. в) y = ln (x² + 6x)",
+   "x² + 6x > 0",
+   "x (x + 6) = 0 , x₁ = 0 , x₂ = −6",
+   "D_f : x ∈ (−∞, −6) ∪ (0, +∞)",
+   "y' = 1/(x² + 6x) · (x² + 6x)'",
+   "y' = (2x + 6)/(x² + 6x)",
+   "2x + 6 = 0 , x = −3",
+   "−3 није у домену (−6 < −3 < 0)",
+   "y ↗ : x ∈ (0, +∞)",
+   "y ↘ : x ∈ (−∞, −6)",
+   "нема екстремних вредности"
+  ],
+  "say": [
+   "Zadatak dva v. Ipsilon jednako logaritam od iks na kvadrat plus šest iks.",
+   "Domen: iks na kvadrat plus šest iks mora biti veće od nule.",
+   "Iks puta zagrada iks plus šest jednako nula. Nule su iks jedan jednako nula i iks dva jednako minus šest.",
+   "Domen: iks pripada od minus beskonačno do minus šest, unija od nula do plus beskonačno.",
+   "Ipsilon prim jednako jedan kroz iks na kvadrat plus šest iks, puta izvod od iks na kvadrat plus šest iks.",
+   "Ipsilon prim jednako dva iks plus šest, kroz iks na kvadrat plus šest iks.",
+   "Dva iks plus šest jednako nula, pa je iks jednako minus tri.",
+   "Minus tri nije u domenu, jer je između minus šest i nule.",
+   "Funkcija raste za iks od nula do plus beskonačno.",
+   "Funkcija opada za iks od minus beskonačno do minus šest.",
+   "Nema ekstremnih vrednosti."
+  ],
+  "imgs": [
+   "slike/2v-ln.png"
+  ]
+ }
+]
