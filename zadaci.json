@@ -765,5 +765,58 @@
     ]
    }
   ]
+ },
+ {
+  "id": "x1-3-mon-1",
+  "group": "x1-3-monotonost",
+  "created": 1797952341908,
+  "title": "y = (x + 1)³/(x + 2)² — монотоност и екстреми",
+  "lines": [
+   "y = (x + 1)³/(x + 2)²",
+   "x + 2 ≠ 0 , x ≠ −2",
+   "D_f : x ∈ (−∞, −2) ∪ (−2, +∞)",
+   "y' = (((x + 1)³)' · (x + 2)² − (x + 1)³ · ((x + 2)²)')/(x + 2)⁴",
+   "((x + 1)³)' = 3(x + 1)² · 1 , ((x + 2)²)' = 2(x + 2) · 1",
+   "y' = (3(x + 1)² · (x + 2)² − (x + 1)³ · 2(x + 2))/(x + 2)⁴",
+   "y' = (x + 1)² (x + 2) ( 3(x + 2) − 2(x + 1) )/(x + 2)³",
+   "y' = (x + 1)² (3x + 6 − 2x − 2)/(x + 2)³",
+   "y' = (x + 1)² (x + 4)/(x + 2)³",
+   "Таблица, ред 1",
+   "Таблица, ред 2",
+   "Таблица, ред 3",
+   "Таблица, последња црта",
+   "1° 2° 3°",
+   "y ↗ : x ∈ (−∞, −4) ∪ (−2, −1) ∪ (−1, +∞)",
+   "y ↘ : x ∈ (−4, −2)",
+   "y(−4) = (−3)³/(−2)² = −27/4",
+   "−1 : y' = 0 али се знак не мења → није екстрем",
+   "−2 : није у домену",
+   "Max (−4 , −27/4)"
+  ],
+  "say": [
+   "Ipsilon je jednako, zagrada iks plus jedan, zatvorena zagrada, na treći, kroz zagrada iks plus dva, zatvorena zagrada, na kvadrat.",
+   "Domen. Iks plus dva različito od nule, pa je iks različito od minus dva.",
+   "De ef: iks pripada od minus beskonačno do minus dva, unija od minus dva do plus beskonačno.",
+   "Ipsilon prim je jednako, gore: zagrada iks plus jedan na treći, zatvorena zagrada, prim, puta zagrada iks plus dva, zatvorena zagrada, na kvadrat, minus zagrada iks plus jedan, zatvorena zagrada, na treći, puta zagrada iks plus dva na kvadrat, zatvorena zagrada, prim. Dole: zagrada iks plus dva, zatvorena zagrada, na četvrti.",
+   "Sa strane piši: zagrada iks plus jedan na treći, prim, je tri puta zagrada iks plus jedan, zatvorena zagrada, na kvadrat, puta jedan. Zagrada iks plus dva na kvadrat, prim, je dva puta zagrada iks plus dva, zatvorena zagrada, puta jedan.",
+   "Ipsilon prim je jednako, gore: tri puta zagrada iks plus jedan, zatvorena zagrada, na kvadrat, puta zagrada iks plus dva, zatvorena zagrada, na kvadrat, minus zagrada iks plus jedan, zatvorena zagrada, na treći, puta dva puta zagrada iks plus dva, zatvorena zagrada. Dole: zagrada iks plus dva, zatvorena zagrada, na četvrti.",
+   "Izvuci ispred zagrada iks plus jedan na kvadrat i zagrada iks plus dva. Ipsilon prim je jednako, gore: zagrada iks plus jedan, zatvorena zagrada, na kvadrat, puta zagrada iks plus dva, zatvorena zagrada, puta velika zagrada: tri puta zagrada iks plus dva, zatvorena zagrada, minus dva puta zagrada iks plus jedan, zatvorena zagrada, zatvorena velika zagrada. Gore precrtaj zagradu iks plus dva, a dole precrtaj četvrti i piši treći.",
+   "Ipsilon prim je jednako, gore: zagrada iks plus jedan, zatvorena zagrada, na kvadrat, puta zagrada tri iks plus šest minus dva iks minus dva, zatvorena zagrada. Dole: zagrada iks plus dva, zatvorena zagrada, na treći.",
+   "Ipsilon prim je jednako, gore: zagrada iks plus jedan, zatvorena zagrada, na kvadrat, puta zagrada iks plus četiri, zatvorena zagrada. Dole: zagrada iks plus dva, zatvorena zagrada, na treći. Uokviri.",
+   "Tablica. Piši: zagrada iks plus jedan, zatvorena zagrada, na kvadrat jednako nula, ispod piši iks jednako minus jedan. Pored crtaj crtu, na njoj piši plus plus plus plus, svuda plus, jer je na kvadrat.",
+   "Ispod piši: iks plus četiri jednako nula, ispod piši iks jednako minus četiri. Pored crtaj crtu, na njoj piši minus do minus četiri, posle plus plus plus.",
+   "Ispod piši: zagrada iks plus dva, zatvorena zagrada, na treći jednako nula, ispod piši iks jednako minus dva. Pored crtaj crtu, na njoj piši minus minus do minus dva, posle plus plus.",
+   "Ispod crtaj dugu crtu i pomnoži znakove: plus, pa minus, pa plus, pa plus. Obeleži minus četiri, minus dva i minus jedan. Ispod piši strelice: nagore, pa nadole, pa nagore, pa nagore.",
+   "Pored vitičasta zagrada. Jedan: u minus četiri funkcija menja monotonost, strelica nagore pa nadole. Dva: prvi izvod u minus četiri je nula. Tri: minus četiri jeste u domenu. Dakle minus četiri je maksimum.",
+   "Ipsilon raste: iks pripada od minus beskonačno do minus četiri, unija od minus dva do minus jedan, unija od minus jedan do plus beskonačno.",
+   "Ipsilon opada: iks pripada od minus četiri do minus dva.",
+   "Sa strane: ipsilon od minus četiri je jednako zagrada minus tri na treći kroz zagrada minus dva na kvadrat, to je minus dvadeset sedam kroz četiri.",
+   "Minus jedan: prvi izvod je nula, ali se znak ne menja, pa nije ekstrem.",
+   "Minus dva nije u domenu.",
+   "Maksimum, u zagradi minus četiri i minus dvadeset sedam kroz četiri. Uokviri."
+  ],
+  "imgs": [
+   "slike/x1-3-monotonost.png"
+  ]
  }
 ]
