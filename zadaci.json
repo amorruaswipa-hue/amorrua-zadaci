@@ -818,5 +818,184 @@
   "imgs": [
    "slike/x1-3-monotonost.png"
   ]
+ },
+ {
+  "id": "k22-1",
+  "group": "kontrolni-22-12",
+  "created": 1797954861265,
+  "title": "1. y = tg (1 − eˣ)/(1 + eˣ) — први извод",
+  "lines": [
+   "y = tg (1 − eˣ)/(1 + eˣ)",
+   "(tg u)' = 1/cos²u · u'",
+   "y' = 1/cos²(…) · (…)'",
+   "y' = 1/cos²(…) · ((1 − eˣ)' · (1 + eˣ) − (1 − eˣ) · (1 + eˣ)')/(1 + eˣ)²",
+   "y' = 1/cos²(…) · (−eˣ (1 + eˣ) − (1 − eˣ) eˣ)/(1 + eˣ)²",
+   "y' = 1/cos²(…) · (−eˣ − e²ˣ − eˣ + e²ˣ)/(1 + eˣ)²",
+   "y' = 1/cos²(…) · (−2eˣ)/(1 + eˣ)²",
+   "y' = −2eˣ/((1 + eˣ)² · cos²(1 − eˣ)/(1 + eˣ))"
+  ],
+  "say": [
+   "Jedan. Odrediti prvi izvod. Ipsilon je jednako tangens od jedan minus e na iks kroz jedan plus e na iks.",
+   "Piši: tangens u, prim, je jedan kroz kosinus na kvadrat u, puta u prim.",
+   "Ipsilon prim je jednako jedan kroz kosinus na kvadrat od jedan minus e na iks kroz jedan plus e na iks, puta zagrada jedan minus e na iks kroz jedan plus e na iks, zatvorena zagrada, prim.",
+   "Ipsilon prim je jednako jedan kroz kosinus na kvadrat od toga, puta razlomak. Gore: zagrada jedan minus e na iks, zatvorena zagrada, prim, puta zagrada jedan plus e na iks, zatvorena zagrada, minus zagrada jedan minus e na iks, zatvorena zagrada, puta zagrada jedan plus e na iks, zatvorena zagrada, prim. Dole: zagrada jedan plus e na iks, zatvorena zagrada, na kvadrat.",
+   "Gore sada: minus e na iks puta zagrada jedan plus e na iks, zatvorena zagrada, minus zagrada jedan minus e na iks, zatvorena zagrada, puta e na iks. Dole isto.",
+   "Pomnoži: gore minus e na iks, minus e na dva iks, minus e na iks, plus e na dva iks. E na dva iks se skraćuje, precrtaj ih.",
+   "Ipsilon prim je jednako jedan kroz kosinus na kvadrat od toga, puta minus dva e na iks kroz zagrada jedan plus e na iks, zatvorena zagrada, na kvadrat.",
+   "Uokviri: ipsilon prim je jednako, gore minus dva e na iks, dole zagrada jedan plus e na iks, zatvorena zagrada, na kvadrat, puta kosinus na kvadrat od jedan minus e na iks kroz jedan plus e na iks."
+  ],
+  "imgs": [
+   "slike/k22-1.png"
+  ]
+ },
+ {
+  "id": "k22-2",
+  "group": "kontrolni-22-12",
+  "created": 1797954861266,
+  "title": "2. y = ½ √(x − x²) + (x − ½) arcsin √x — први извод",
+  "lines": [
+   "y = 1/2 √(x − x²) + (x − 1/2) arcsin √x",
+   "(√(x − x²))' = (1 − 2x)/(2√(x − x²))",
+   "(arcsin √x)' = 1/√(1 − x) · 1/(2√x)",
+   "y' = 1/2 · (1 − 2x)/(2√(x − x²)) + 1 · arcsin √x + (x − 1/2) · 1/√(1 − x) · 1/(2√x)",
+   "√(1 − x) · √x = √(x − x²)",
+   "y' = (1 − 2x)/(4√(x − x²)) + arcsin √x + (2x − 1)/2 · 1/(2√(x − x²))",
+   "y' = (1 − 2x)/(4√(x − x²)) + arcsin √x + (2x − 1)/(4√(x − x²))",
+   "y' = arcsin √x"
+  ],
+  "say": [
+   "Dva. Odrediti prvi izvod. Ipsilon je jednako jedna polovina koren iz iks minus iks na kvadrat, plus zagrada iks minus jedna polovina, zatvorena zagrada, puta arkus sinus koren iz iks.",
+   "Sa strane piši: koren iz iks minus iks na kvadrat, prim, je jedan minus dva iks kroz dva koren iz iks minus iks na kvadrat.",
+   "Arkus sinus koren iz iks, prim, je jedan kroz koren iz jedan minus iks, puta jedan kroz dva koren iz iks.",
+   "Ipsilon prim je jednako jedna polovina puta jedan minus dva iks kroz dva koren iz iks minus iks na kvadrat, plus jedan puta arkus sinus koren iz iks, plus zagrada iks minus jedna polovina, zatvorena zagrada, puta jedan kroz koren iz jedan minus iks, puta jedan kroz dva koren iz iks.",
+   "Piši: koren iz jedan minus iks puta koren iz iks je koren iz iks minus iks na kvadrat.",
+   "Ipsilon prim je jednako jedan minus dva iks kroz četiri koren iz iks minus iks na kvadrat, plus arkus sinus koren iz iks, plus dva iks minus jedan kroz dva, puta jedan kroz dva koren iz iks minus iks na kvadrat.",
+   "Prvi i treći razlomak su suprotni, skraćuju se. Precrtaj oba.",
+   "Uokviri: ipsilon prim je jednako arkus sinus koren iz iks."
+  ],
+  "imgs": [
+   "slike/k22-2.png"
+  ]
+ },
+ {
+  "id": "k22-3",
+  "group": "kontrolni-22-12",
+  "created": 1797954861267,
+  "title": "3. y = √(x² + 2x + 6) — други извод",
+  "lines": [
+   "y = √(x² + 2x + 6)",
+   "y' = (2x + 2)/(2√(x² + 2x + 6))",
+   "y' = 2(x + 1)/(2√(x² + 2x + 6))",
+   "y' = (x + 1)/√(x² + 2x + 6)",
+   "y'' = ((x + 1)' · √(…) − (x + 1) · (√(…))')/(x² + 2x + 6)",
+   "y'' = (1 · √(…) − (x + 1) · (x + 1)/√(…))/(x² + 2x + 6)",
+   "y'' = ((x² + 2x + 6 − (x + 1)²)/√(…))/(x² + 2x + 6)",
+   "y'' = (x² + 2x + 6 − x² − 2x − 1)/((x² + 2x + 6) √(x² + 2x + 6))",
+   "y'' = 5/((x² + 2x + 6) √(x² + 2x + 6))"
+  ],
+  "say": [
+   "Tri. Odrediti drugi izvod. Ipsilon je jednako koren iz iks na kvadrat plus dva iks plus šest.",
+   "Ipsilon prim je jednako dva iks plus dva kroz dva koren iz iks na kvadrat plus dva iks plus šest. Sa strane: zagrada iks na kvadrat plus dva iks plus šest, zatvorena zagrada, prim, je dva iks plus dva.",
+   "Gore izvuci dva: dva puta zagrada iks plus jedan, zatvorena zagrada. Precrtaj dvojke gore i dole.",
+   "Uokviri: ipsilon prim je jednako iks plus jedan kroz koren iz iks na kvadrat plus dva iks plus šest.",
+   "Ipsilon sekund je jednako, gore: zagrada iks plus jedan, zatvorena zagrada, prim, puta koren iz iks na kvadrat plus dva iks plus šest, minus zagrada iks plus jedan, zatvorena zagrada, puta zagrada koren iz iks na kvadrat plus dva iks plus šest, zatvorena zagrada, prim. Dole: iks na kvadrat plus dva iks plus šest.",
+   "Gore: jedan puta koren iz iks na kvadrat plus dva iks plus šest, minus zagrada iks plus jedan, zatvorena zagrada, puta iks plus jedan kroz koren iz iks na kvadrat plus dva iks plus šest.",
+   "Gore svedi na zajednički: iks na kvadrat plus dva iks plus šest minus zagrada iks plus jedan, zatvorena zagrada, na kvadrat, kroz koren. Dole ostaje iks na kvadrat plus dva iks plus šest.",
+   "Ipsilon sekund je jednako iks na kvadrat plus dva iks plus šest minus iks na kvadrat minus dva iks minus jedan, kroz zagrada iks na kvadrat plus dva iks plus šest, zatvorena zagrada, puta koren iz iks na kvadrat plus dva iks plus šest.",
+   "Uokviri: ipsilon sekund je jednako pet kroz zagrada iks na kvadrat plus dva iks plus šest, zatvorena zagrada, puta koren iz iks na kvadrat plus dva iks plus šest."
+  ],
+  "imgs": [
+   "slike/k22-3.png"
+  ]
+ },
+ {
+  "id": "k22-4",
+  "group": "kontrolni-22-12",
+  "created": 1797954861268,
+  "title": "4. y = (4x − x²)/(x + 1)² — монотоност и екстреми",
+  "lines": [
+   "y = (4x − x²)/(x + 1)²",
+   "x + 1 ≠ 0 , x ≠ −1",
+   "D_f : x ∈ (−∞, −1) ∪ (−1, +∞)",
+   "y' = ((4x − x²)' · (x + 1)² − (4x − x²) · ((x + 1)²)')/(x + 1)⁴",
+   "y' = ((4 − 2x) · (x + 1)² − (4x − x²) · 2(x + 1))/(x + 1)⁴",
+   "y' = (x + 1) ( (4 − 2x)(x + 1) − 2(4x − x²) )/(x + 1)³",
+   "y' = (4x + 4 − 2x² − 2x − 8x + 2x²)/(x + 1)³",
+   "y' = (4 − 6x)/(x + 1)³",
+   "Таблица, ред 1",
+   "Таблица, ред 2",
+   "Таблица, последња црта",
+   "1° 2° 3°",
+   "y ↘ : x ∈ (−∞, −1) ∪ (2/3, +∞)",
+   "y ↗ : x ∈ (−1, 2/3)",
+   "y(2/3) = (8/3 − 4/9)/(25/9) = 20/25 = 4/5",
+   "Max (2/3 , 4/5)"
+  ],
+  "say": [
+   "Četiri. Ispitati monotonost i odrediti ekstremne vrednosti. Ipsilon je jednako četiri iks minus iks na kvadrat kroz zagrada iks plus jedan, zatvorena zagrada, na kvadrat.",
+   "Domen: iks plus jedan različito od nule, iks različito od minus jedan.",
+   "De ef: iks pripada od minus beskonačno do minus jedan, unija od minus jedan do plus beskonačno.",
+   "Ipsilon prim je jednako, gore: zagrada četiri iks minus iks na kvadrat, zatvorena zagrada, prim, puta zagrada iks plus jedan, zatvorena zagrada, na kvadrat, minus zagrada četiri iks minus iks na kvadrat, zatvorena zagrada, puta zagrada iks plus jedan na kvadrat, zatvorena zagrada, prim. Dole: zagrada iks plus jedan, zatvorena zagrada, na četvrti.",
+   "Gore: zagrada četiri minus dva iks, zatvorena zagrada, puta zagrada iks plus jedan, zatvorena zagrada, na kvadrat, minus zagrada četiri iks minus iks na kvadrat, zatvorena zagrada, puta dva puta zagrada iks plus jedan, zatvorena zagrada. Sa strane: zagrada iks plus jedan na kvadrat, prim, je dva puta zagrada iks plus jedan, zatvorena zagrada, puta jedan.",
+   "Izvuci zagradu iks plus jedan ispred i precrtaj je, dole precrtaj četvrti i piši treći. Gore u velikoj zagradi: zagrada četiri minus dva iks, zatvorena zagrada, puta zagrada iks plus jedan, zatvorena zagrada, minus dva puta zagrada četiri iks minus iks na kvadrat, zatvorena zagrada.",
+   "Pomnoži: četiri iks plus četiri minus dva iks na kvadrat minus dva iks minus osam iks plus dva iks na kvadrat. Dva iks na kvadrat se skraćuje, precrtaj.",
+   "Uokviri: ipsilon prim je jednako četiri minus šest iks kroz zagrada iks plus jedan, zatvorena zagrada, na treći.",
+   "Tablica. Piši: četiri minus šest iks jednako nula, ispod piši iks jednako dve trećine. Pored crtaj crtu, na njoj piši plus plus do dve trećine, posle minus minus.",
+   "Ispod piši: zagrada iks plus jedan, zatvorena zagrada, na treći jednako nula, ispod piši iks jednako minus jedan. Pored crtaj crtu, na njoj piši minus minus do minus jedan, posle plus plus.",
+   "Ispod crtaj dugu crtu: minus, plus, minus. Obeleži minus jedan i dve trećine. Ispod piši strelice: nadole, nagore, nadole.",
+   "Pored vitičasta zagrada. Jedan: u dve trećine funkcija menja monotonost, nagore pa nadole. Dva: prvi izvod u dve trećine je nula. Tri: dve trećine jeste u domenu. Dakle dve trećine je maksimum.",
+   "Ipsilon opada: iks pripada od minus beskonačno do minus jedan, unija od dve trećine do plus beskonačno.",
+   "Ipsilon raste: iks pripada od minus jedan do dve trećine.",
+   "Sa strane: ipsilon od dve trećine je osam trećina minus četiri devetine, kroz dvadeset pet devetina, to je dvadeset kroz dvadeset pet, to je četiri petine.",
+   "Maksimum, u zagradi dve trećine i četiri petine. Uokviri."
+  ],
+  "imgs": [
+   "slike/k22-4.png"
+  ]
+ },
+ {
+  "id": "k22-5",
+  "group": "kontrolni-22-12",
+  "created": 1797954861269,
+  "title": "5. y = (x³ − 1)/x² — конвексност и превојне тачке",
+  "lines": [
+   "y = (x³ − 1)/x²",
+   "x² ≠ 0 , x ≠ 0",
+   "D_f : x ∈ (−∞, 0) ∪ (0, +∞)",
+   "y' = ((x³ − 1)' · x² − (x³ − 1) · (x²)')/x⁴",
+   "y' = (3x² · x² − (x³ − 1) · 2x)/x⁴",
+   "y' = x (3x³ − 2x³ + 2)/x³",
+   "y' = (x³ + 2)/x³",
+   "y'' = ((x³ + 2)' · x³ − (x³ + 2) · (x³)')/x⁶",
+   "y'' = (3x² · x³ − (x³ + 2) · 3x²)/x⁶",
+   "y'' = 3x² (x³ − x³ − 2)/x⁴",
+   "y'' = 3 · (−2)/x⁴",
+   "y'' = −6/x⁴",
+   "Таблица",
+   "1° 2° 3°",
+   "y ∩ : x ∈ (−∞, 0) ∪ (0, +∞)",
+   "нема превојних тачака"
+  ],
+  "say": [
+   "Pet. Ispitati konveksnost i odrediti prevojne tačke. Ipsilon je jednako iks na treći minus jedan kroz iks na kvadrat.",
+   "Domen: iks na kvadrat različito od nule, iks različito od nule.",
+   "De ef: iks pripada od minus beskonačno do nula, unija od nula do plus beskonačno.",
+   "Ipsilon prim je jednako, gore: zagrada iks na treći minus jedan, zatvorena zagrada, prim, puta iks na kvadrat, minus zagrada iks na treći minus jedan, zatvorena zagrada, puta zagrada iks na kvadrat, zatvorena zagrada, prim. Dole: iks na četvrti.",
+   "Gore: tri iks na kvadrat puta iks na kvadrat, minus zagrada iks na treći minus jedan, zatvorena zagrada, puta dva iks. Dole iks na četvrti.",
+   "Izvuci iks ispred i precrtaj ga, dole precrtaj četvrti i piši treći. Gore u zagradi: tri iks na treći minus dva iks na treći plus dva.",
+   "Uokviri: ipsilon prim je jednako iks na treći plus dva kroz iks na treći.",
+   "Ipsilon sekund je jednako, gore: zagrada iks na treći plus dva, zatvorena zagrada, prim, puta iks na treći, minus zagrada iks na treći plus dva, zatvorena zagrada, puta zagrada iks na treći, zatvorena zagrada, prim. Dole: iks na šesti.",
+   "Gore: tri iks na kvadrat puta iks na treći, minus zagrada iks na treći plus dva, zatvorena zagrada, puta tri iks na kvadrat.",
+   "Izvuci tri iks na kvadrat ispred, precrtaj iks na kvadrat, dole precrtaj šesti i piši četvrti. Gore: tri puta zagrada iks na treći minus iks na treći minus dva, zatvorena zagrada.",
+   "Ipsilon sekund je jednako tri puta minus dva kroz iks na četvrti.",
+   "Uokviri: ipsilon sekund je jednako minus šest kroz iks na četvrti.",
+   "Tablica. Piši: minus šest, pored crtaj crtu, na njoj svuda minus. Ispod piši: iks na četvrti jednako nula, ispod iks jednako nula. Pored crtaj crtu, svuda plus. Ispod crtaj dugu crtu: minus, minus. Obeleži nulu. Ispod piši obrnuto U, obrnuto U.",
+   "Pored vitičasta zagrada. Jedan: svuda je obrnuto U, ne menja se. Dva: drugi izvod nikad nije nula. Tri: nula nije u domenu. Dakle nema prevojnih tačaka.",
+   "Ipsilon obrnuto U: iks pripada od minus beskonačno do nula, unija od nula do plus beskonačno.",
+   "Nema prevojnih tačaka. Uokviri."
+  ],
+  "imgs": [
+   "slike/k22-5.png"
+  ]
  }
 ]
