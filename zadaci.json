@@ -100,5 +100,37 @@
   "imgs": [
    "slike/2026-12-22-test-1b.png"
   ]
+ },
+ {
+  "id": "2026-12-22-test-1a-konv",
+  "created": 1797938578989,
+  "title": "1. а) конвексност",
+  "lines": [
+   "1. а) y = ln ((x − 1)/(x + 4)) — конвексност",
+   "D_f : x ∈ (−∞, −4) ∪ (1, +∞)",
+   "y' = 5/((x − 1)(x + 4)) = 5/(x² + 3x − 4)",
+   "y'' = (5' · (x² + 3x − 4) − 5 · (x² + 3x − 4)')/(x² + 3x − 4)²",
+   "y'' = (0 · (x² + 3x − 4) − 5 · (2x + 3))/(x² + 3x − 4)²",
+   "y'' = (−10x − 15)/(x² + 3x − 4)²",
+   "−10x − 15 = 0 , x = −3/2 , није у домену",
+   "y ∪ : x ∈ (−∞, −4)",
+   "y ∩ : x ∈ (1, +∞)",
+   "нема превојних тачака"
+  ],
+  "say": [
+   "Zadatak jedan a, konveksnost. Ipsilon jednako logaritam od iks minus jedan kroz iks plus četiri.",
+   "Domen: iks pripada od minus beskonačno do minus četiri, unija od jedan do plus beskonačno.",
+   "Ipsilon prim jednako pet kroz iks na kvadrat plus tri iks minus četiri.",
+   "Ipsilon sekund jednako: izvod od pet puta iks na kvadrat plus tri iks minus četiri, minus pet puta izvod od iks na kvadrat plus tri iks minus četiri, sve kroz iks na kvadrat plus tri iks minus četiri, na kvadrat.",
+   "Izvod od pet je nula, a izvod od iks na kvadrat plus tri iks minus četiri je dva iks plus tri.",
+   "Ipsilon sekund jednako minus deset iks minus petnaest, kroz iks na kvadrat plus tri iks minus četiri, na kvadrat.",
+   "Minus deset iks minus petnaest jednako nula, pa je iks minus tri polovine, a to nije u domenu.",
+   "Funkcija je konveksna za iks od minus beskonačno do minus četiri.",
+   "Funkcija je konkavna za iks od jedan do plus beskonačno.",
+   "Nema prevojnih tačaka."
+  ],
+  "imgs": [
+   "slike/2026-12-22-test-1a-konv.png"
+  ]
  }
 ]
