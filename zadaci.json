@@ -571,8 +571,7 @@
      "(arcsin x)' = 1/√(1 − x²)",
      "(arccos x)' = −1/√(1 − x²)",
      "(arctg x)' = 1/(1 + x²)",
-     "(arcctg x)' = −1/(1 + x²)",
-     "√x = x^(1/2) , 1/x³ = x⁻³"
+     "(arcctg x)' = −1/(1 + x²)"
     ],
     "say": [
      "Tablica izvoda elementarnih funkcija.",
@@ -592,8 +591,7 @@
      "Izvod arkus sinusa je jedan kroz koren iz jedan minus iks na kvadrat.",
      "Izvod arkus kosinusa je minus jedan kroz koren iz jedan minus iks na kvadrat.",
      "Izvod arkus tangensa je jedan kroz jedan plus iks na kvadrat.",
-     "Izvod arkus kotangensa je minus jedan kroz jedan plus iks na kvadrat.",
-     "Pre izvoda koren i razlomak piši kao stepen: koren iz iks je iks na jednu polovinu, a jedan kroz iks na treći je iks na minus tri."
+     "Izvod arkus kotangensa je minus jedan kroz jedan plus iks na kvadrat."
     ]
    },
    {
@@ -728,6 +726,174 @@
      "Poslednji red: u svakoj koloni pomnoži sve znakove odozgo.",
      "Ako u koloni ima paran broj minusa, rezultat je plus. Ako je neparan, rezultat je minus.",
      "Uspravnu liniju povlačiš kroz svaku nulu i kroz svaku tačku koja nije u domenu."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ispravka-koren-1",
+  "group": "ispravka-koren",
+  "kind": "lesson",
+  "created": 1797951440859,
+  "groupTitle": "Исправка: корен остаје корен",
+  "title": "Исправка: корен остаје корен",
+  "sections": [
+   {
+    "title": "Корен остаје корен",
+    "img": "slike/domen-k.png",
+    "lines": [
+     "Корен остаје корен",
+     "(√x)' = 1/(2√x)",
+     "(√f)' = f'/(2√f)",
+     "корен не претварамо у степен",
+     "y = √(x² + 8x)",
+     "y' = 1/(2√(x² + 8x)) · (x² + 8x)'",
+     "y' = (2x + 8)/(2√(x² + 8x)) = (x + 4)/√(x² + 8x)"
+    ],
+    "say": [
+     "Ispravka: koren ostaje koren.",
+     "Izvod korena iz iks je jedan kroz dva koren iz iks.",
+     "Izvod korena iz ef je ef prim kroz dva koren iz ef.",
+     "Koren ne pretvaramo u stepen. Pišemo koren, kao u svesci.",
+     "Primer: ipsilon jednako koren iz iks na kvadrat plus osam iks.",
+     "Ipsilon prim jednako jedan kroz dva koren iz iks na kvadrat plus osam iks, puta zagrada iks na kvadrat plus osam iks, zatvorena zagrada, prim.",
+     "Ipsilon prim jednako dva iks plus osam kroz dva koren iz iks na kvadrat plus osam iks. Gore izvučeš dvojku i skratiš: iks plus četiri kroz koren iz iks na kvadrat plus osam iks."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lekcija-domen-1",
+  "group": "lekcija-domen",
+  "kind": "lesson",
+  "created": 1797951440860,
+  "groupTitle": "Домен сложених функција",
+  "title": "Домен сложених функција",
+  "sections": [
+   {
+    "title": "1. Домен корак по корак",
+    "img": "slike/domen-1.png",
+    "lines": [
+     "Домен корак по корак",
+     "1) нађи сваки опасан део",
+     "A/B → B ≠ 0",
+     "√A → A ≥ 0",
+     "…/√A → A > 0",
+     "ln A → A > 0",
+     "…/ln A → A > 0 ∧ A ≠ 1",
+     "tg x → cos x ≠ 0",
+     "arcsin A → −1 ≤ A ≤ 1",
+     "eᴬ , sin , cos , полином → ништа",
+     "2) за сваки део напиши услов",
+     "3) реши сваки услов посебно",
+     "4) све на једну праву, узми где важе сви",
+     "5) запиши D_f",
+     "√A у имениоцу: > 0",
+     "√A/B : A ≥ 0 и B ≠ 0",
+     "√(A/B) : A/B ≥ 0 и B ≠ 0",
+     "√4 = 2 нема услов"
+    ],
+    "say": [
+     "Domen korak po korak.",
+     "Prvo: nađi svaki opasan deo funkcije. To su razlomak, koren, logaritam, tangens i arkus sinus.",
+     "Razlomak: imenilac mora biti različit od nule.",
+     "Koren: ono pod korenom veće ili jednako nuli.",
+     "Koren u imeniocu: ono pod korenom strogo veće od nule.",
+     "Logaritam: ono u logaritmu strogo veće od nule.",
+     "Logaritam u imeniocu: a veće od nule i a različito od jedan.",
+     "Tangens: kosinus različit od nule.",
+     "Arkus sinus: ono unutra između minus jedan i jedan.",
+     "E na nešto, sinus, kosinus i polinom nemaju uslov.",
+     "Drugo: za svaki opasan deo napiši uslov, jedan ispod drugog.",
+     "Treće: reši svaki uslov posebno.",
+     "Četvrto: nacrtaj sve uslove na jednu brojevnu pravu i uzmi samo deo gde važe svi uslovi zajedno.",
+     "Peto: zapiši domen. Obla zagrada za veće, manje, različito i beskonačno. Uglasta za veće ili jednako i manje ili jednako.",
+     "Pazi: koren u imeniocu mora biti strogo veći od nule.",
+     "Koren iz a kroz be: dva uslova. A veće ili jednako nuli, i be različito od nule.",
+     "Koren iz razlomka: razlomak veće ili jednako nuli, i imenilac različit od nule. To rešavaš tablicom znakova.",
+     "Broj pod korenom, na primer koren iz četiri, nema uslov. To je samo broj dva."
+    ]
+   },
+   {
+    "title": "2. Примери: корен и разломак",
+    "img": "slike/domen-2.png",
+    "lines": [
+     "1) y = √(x − 2)/(2x − 3)",
+     "x − 2 ≥ 0 → x ≥ 2",
+     "2x − 3 ≠ 0 → x ≠ 3/2",
+     "права: [2, +∞) и без 3/2",
+     "D_f : x ∈ [2, +∞)",
+     "2) y = √(x − 2)/(x − 4)",
+     "x − 2 ≥ 0 → x ≥ 2",
+     "x − 4 ≠ 0 → x ≠ 4",
+     "права: од 2 , без 4",
+     "D_f : x ∈ [2, 4) ∪ (4, +∞)"
+    ],
+    "say": [
+     "Primer jedan: ipsilon jednako koren iz iks minus dva, kroz dva iks minus tri.",
+     "Piši: iks minus dva veće ili jednako nuli, to je uslov za koren. Iks veće ili jednako dva.",
+     "Ispod piši: dva iks minus tri različito od nule, to je uslov za imenilac. Iks različito od tri polovine.",
+     "Crtaj pravu i obeleži tri polovine i dva. Prvi uslov: od dva nadesno, puna tačka kod dva. Drugi uslov: svuda osim tri polovine, prazan kružić kod tri polovine.",
+     "Zajedno važe od dva do plus beskonačno, uglasta zagrada kod dva. Tri polovine je levo od dva, pa ne smeta.",
+     "Primer dva: ipsilon jednako koren iz iks minus dva, kroz iks minus četiri.",
+     "Piši: iks minus dva veće ili jednako nuli. Iks veće ili jednako dva.",
+     "Ispod piši: iks minus četiri različito od nule. Iks različito od četiri.",
+     "Na pravoj: od dva nadesno, puna tačka kod dva, a kod četiri prazan kružić, jer četiri ne sme.",
+     "Domen: od dva do četiri, uglasta zagrada kod dva, obla kod četiri, unija od četiri do plus beskonačno."
+    ]
+   },
+   {
+    "title": "3. Примери: корен доле и ln",
+    "img": "slike/domen-3.png",
+    "lines": [
+     "3) y = 1/√(x² − 4)",
+     "x² − 4 > 0 → (x − 2)(x + 2) > 0",
+     "D_f : x ∈ (−∞, −2) ∪ (2, +∞)",
+     "4) y = ln (x + 1)/(x − 3)",
+     "x + 1 > 0 → x > −1",
+     "x − 3 ≠ 0 → x ≠ 3",
+     "D_f : x ∈ (−1, 3) ∪ (3, +∞)",
+     "5) y = √(x + 3) + ln (5 − x)",
+     "x + 3 ≥ 0 → x ≥ −3",
+     "5 − x > 0 → x < 5",
+     "D_f : x ∈ [−3, 5)"
+    ],
+    "say": [
+     "Primer tri: ipsilon jednako jedan kroz koren iz iks na kvadrat minus četiri. Koren je dole, pa je uslov strogo veće od nule.",
+     "Piši: iks na kvadrat minus četiri veće od nule. To je zagrada iks minus dva, zatvorena zagrada, puta zagrada iks plus dva, zatvorena zagrada, veće od nule. Nule su minus dva i dva. Crtaj parabolu: plus, minus, plus.",
+     "Uzimaš gde je plus, bez nula: od minus beskonačno do minus dva, unija od dva do plus beskonačno, obe zagrade oble.",
+     "Primer četiri: ipsilon jednako logaritam od iks plus jedan, kroz iks minus tri.",
+     "Piši: iks plus jedan veće od nule, to je uslov za logaritam. Iks veće od minus jedan.",
+     "Ispod piši: iks minus tri različito od nule. Iks različito od tri.",
+     "Domen: od minus jedan do tri, unija od tri do plus beskonačno, sve oble zagrade.",
+     "Primer pet: ipsilon jednako koren iz iks plus tri, plus logaritam od pet minus iks.",
+     "Piši: iks plus tri veće ili jednako nuli. Iks veće ili jednako minus tri.",
+     "Ispod piši: pet minus iks veće od nule. Minus iks veće od minus pet, a kad podeliš sa minus jedan znak se okreće: iks manje od pet.",
+     "Zajedno: od minus tri do pet, uglasta zagrada kod minus tri, obla kod pet."
+    ]
+   },
+   {
+    "title": "4. Примери: ln доле и корен разломка",
+    "img": "slike/domen-4.png",
+    "lines": [
+     "6) y = (x + 1)/ln x",
+     "x > 0",
+     "ln x ≠ 0 → x ≠ 1",
+     "D_f : x ∈ (0, 1) ∪ (1, +∞)",
+     "7) y = √((x − 1)/(x + 2))",
+     "(x − 1)/(x + 2) ≥ 0 ∧ x + 2 ≠ 0",
+     "таблица",
+     "D_f : x ∈ (−∞, −2) ∪ [1, +∞)"
+    ],
+    "say": [
+     "Primer šest: ipsilon jednako iks plus jedan, kroz logaritam od iks.",
+     "Piši: iks veće od nule, to je uslov za logaritam.",
+     "Ispod piši: logaritam od iks različito od nule, jer je u imeniocu. Logaritam je nula za iks jednako jedan, pa iks različito od jedan.",
+     "Domen: od nule do jedan, unija od jedan do plus beskonačno, sve oble zagrade.",
+     "Primer sedam: ipsilon jednako koren iz razlomka iks minus jedan kroz iks plus dva.",
+     "Piši: iks minus jedan kroz iks plus dva veće ili jednako nuli, i iks plus dva različito od nule.",
+     "Tablica. Piši: iks minus jedan jednako nula, ispod iks jednako jedan. Pored crtaj crtu: minus, minus, minus do jedan, posle plus, plus, plus. Ispod piši: iks plus dva jednako nula, ispod iks jednako minus dva. Pored crtaj crtu: minus, minus, minus do minus dva, posle plus, plus, plus. Ispod crtaj poslednju crtu sa minus dva i jedan: levo plus, između minus, desno plus.",
+     "Uzimaš gde je plus. Jedan ulazi jer je veće ili jednako, pa ide uglasta zagrada. Minus dva ne ulazi jer je u imeniocu, pa ide obla. Domen: od minus beskonačno do minus dva, unija od jedan do plus beskonačno."
     ]
    }
   ]
