@@ -541,5 +541,195 @@
     ]
    }
   ]
+ },
+ {
+  "id": "lekcija-tablice-1",
+  "group": "lekcija-tablice",
+  "kind": "lesson",
+  "created": 1797950308697,
+  "groupTitle": "Таблица извода, домен и знаци",
+  "title": "Таблица извода, домен и знаци",
+  "sections": [
+   {
+    "title": "1. Таблица извода",
+    "img": "slike/lekcija2-1.png",
+    "lines": [
+     "Таблица извода",
+     "c' = 0",
+     "x' = 1",
+     "(xⁿ)' = n · xⁿ⁻¹",
+     "(√x)' = 1/(2√x)",
+     "(1/x)' = −1/x²",
+     "(eˣ)' = eˣ",
+     "(aˣ)' = aˣ · ln a",
+     "(ln x)' = 1/x",
+     "(logₐ x)' = 1/(x · ln a)",
+     "(sin x)' = cos x",
+     "(cos x)' = −sin x",
+     "(tg x)' = 1/cos²x",
+     "(ctg x)' = −1/sin²x",
+     "(arcsin x)' = 1/√(1 − x²)",
+     "(arccos x)' = −1/√(1 − x²)",
+     "(arctg x)' = 1/(1 + x²)",
+     "(arcctg x)' = −1/(1 + x²)",
+     "√x = x^(1/2) , 1/x³ = x⁻³"
+    ],
+    "say": [
+     "Tablica izvoda elementarnih funkcija.",
+     "Izvod konstante je nula.",
+     "Izvod od iks je jedan.",
+     "Izvod od iks na n je n puta iks na n minus jedan.",
+     "Izvod korena iz iks je jedan kroz dva koren iz iks.",
+     "Izvod od jedan kroz iks je minus jedan kroz iks na kvadrat.",
+     "Izvod od e na iks je e na iks.",
+     "Izvod od a na iks je a na iks puta logaritam od a.",
+     "Izvod logaritma od iks je jedan kroz iks.",
+     "Izvod logaritma od iks za osnovu a je jedan kroz iks puta logaritam od a.",
+     "Izvod sinusa je kosinus.",
+     "Izvod kosinusa je minus sinus.",
+     "Izvod tangensa je jedan kroz kosinus na kvadrat iks.",
+     "Izvod kotangensa je minus jedan kroz sinus na kvadrat iks.",
+     "Izvod arkus sinusa je jedan kroz koren iz jedan minus iks na kvadrat.",
+     "Izvod arkus kosinusa je minus jedan kroz koren iz jedan minus iks na kvadrat.",
+     "Izvod arkus tangensa je jedan kroz jedan plus iks na kvadrat.",
+     "Izvod arkus kotangensa je minus jedan kroz jedan plus iks na kvadrat.",
+     "Pre izvoda koren i razlomak piši kao stepen: koren iz iks je iks na jednu polovinu, a jedan kroz iks na treći je iks na minus tri."
+    ]
+   },
+   {
+    "title": "2. Правила и сложена функција",
+    "img": "slike/lekcija2-2.png",
+    "lines": [
+     "Правила извода",
+     "(c · f)' = c · f'",
+     "(f ± g)' = f' ± g'",
+     "(f · g)' = f' · g + f · g'",
+     "(f/g)' = (f' · g − f · g')/g²",
+     "(g(f(x)))' = g'(f(x)) · f'(x)",
+     "(fⁿ)' = n · fⁿ⁻¹ · f'",
+     "(√f)' = f'/(2√f)",
+     "(ln f)' = f'/f",
+     "(e^f)' = e^f · f'",
+     "(sin f)' = cos f · f'",
+     "(arctg f)' = f'/(1 + f²)",
+     "(√(x² + 8x))' = (x + 4)/√(x² + 8x)"
+    ],
+    "say": [
+     "Pravila izvoda.",
+     "Konstanta ispred ostaje ispred: izvod od c puta ef je c puta ef prim.",
+     "Izvod zbira je zbir izvoda: ef plus ge, prim, je ef prim plus ge prim.",
+     "Izvod proizvoda: ef prim puta ge, plus ef puta ge prim.",
+     "Izvod količnika: gore je ef prim puta ge, minus ef puta ge prim. Dole je ge na kvadrat. Pazi: minus, i taj redosled.",
+     "Složena funkcija: izvod spoljašnje, puta izvod unutrašnje.",
+     "Ef na n, prim, je n puta ef na n minus jedan, puta ef prim.",
+     "Koren iz ef, prim, je ef prim kroz dva koren iz ef.",
+     "Logaritam od ef, prim, je ef prim kroz ef.",
+     "E na ef, prim, je e na ef puta ef prim.",
+     "Sinus od ef, prim, je kosinus od ef puta ef prim.",
+     "Arkus tangens od ef, prim, je ef prim kroz jedan plus ef na kvadrat.",
+     "Primer: koren iz iks na kvadrat plus osam iks, prim, je dva iks plus osam kroz dva koren iz iks na kvadrat plus osam iks, a kad skratiš dvojku: iks plus četiri kroz koren iz iks na kvadrat plus osam iks."
+    ]
+   },
+   {
+    "title": "3. Домен: сви услови",
+    "img": "slike/lekcija2-3.png",
+    "lines": [
+     "Домен: сви услови",
+     "A/B : B ≠ 0",
+     "√A : A ≥ 0",
+     "…/√A : A > 0",
+     "ln A : A > 0",
+     "…/ln A : A > 0 и A ≠ 1",
+     "tg x : cos x ≠ 0 , ctg x : sin x ≠ 0",
+     "arcsin A , arccos A : −1 ≤ A ≤ 1",
+     "eᴬ , sin , cos , arctg , полином : без услова",
+     "∛A : без услова",
+     "више услова → сви истовремено",
+     "D_f : x ∈ …"
+    ],
+    "say": [
+     "Domen. Svi uslovi koje proveravaš.",
+     "Razlomak: imenilac mora biti različit od nule. Piši: be različito od nule.",
+     "Koren: ono pod korenom mora biti veće ili jednako nuli. Nula je dozvoljena.",
+     "Koren u imeniocu: ono pod korenom mora biti strogo veće od nule, jer dole ne sme nula.",
+     "Logaritam: ono u logaritmu mora biti strogo veće od nule. Isto važi za logaritam bilo koje osnove.",
+     "Logaritam u imeniocu: a veće od nule, i a različito od jedan, jer je logaritam od jedan nula.",
+     "Tangens: kosinus različit od nule. Kotangens: sinus različit od nule.",
+     "Arkus sinus i arkus kosinus: ono unutra mora biti između minus jedan i jedan, uključujući i njih.",
+     "E na nešto, sinus, kosinus, arkus tangens i polinom nemaju uslov. Tu je domen svi realni brojevi.",
+     "Treći koren, i svaki neparan koren, nema uslov.",
+     "Kad ima više uslova, svi moraju da važe u isto vreme. Uzimaš presek.",
+     "Na kraju domen pišeš kao intervale spojene znakom unija."
+    ]
+   },
+   {
+    "title": "4. Знаци и интервали",
+    "img": "slike/lekcija2-4.png",
+    "lines": [
+     "Знаци и интервали",
+     "> веће , < мање",
+     "≥ , ≤",
+     "= , ≠",
+     "( ) отворена заграда",
+     "[ ] затворена заграда",
+     "∞ увек са (",
+     "∪ унија , ∩ / ∧ пресек",
+     "x − 3 > 0 → x ∈ (3, +∞)",
+     "x² − 4x ≥ 0 → x ∈ (−∞, 0] ∪ [4, +∞)",
+     "(x − 1)/(x + 4) > 0 → x ∈ (−∞, −4) ∪ (1, +∞)",
+     "−2x > 6 → x < −3"
+    ],
+    "say": [
+     "Znaci nejednakosti i intervali.",
+     "Veće i manje su strogi znaci: tačka ne ulazi.",
+     "Veće ili jednako i manje ili jednako: tačka ulazi.",
+     "Jednako i različito. Kod različito, ta jedna tačka se izbacuje.",
+     "Obla zagrada znači da tačka ne ulazi. Koristiš je za veće, manje, različito i uvek uz beskonačno.",
+     "Uglasta zagrada znači da tačka ulazi. Koristiš je za veće ili jednako i manje ili jednako.",
+     "Pored beskonačnosti uvek ide obla zagrada, na primer od minus beskonačno do dva, uglasta zagrada, ili od jedan do plus beskonačno.",
+     "Unija znači ili, spajaš intervale. Presek znači i, uzimaš samo ono zajedničko.",
+     "Primer: iks minus tri veće od nule, pa je iks veće od tri. Iks pripada od tri do plus beskonačno, obla zagrada kod tri.",
+     "Primer: iks na kvadrat minus četiri iks veće ili jednako nuli. Iks puta zagrada iks minus četiri, zatvorena zagrada, veće ili jednako nuli. Parabola je plus spolja, pa iks pripada od minus beskonačno do nule, unija od četiri do plus beskonačno, sa uglastim zagradama kod nule i četiri.",
+     "Primer: iks minus jedan kroz iks plus četiri veće od nule. Rešavaš tablicom znakova i uzimaš gde je plus: od minus beskonačno do minus četiri, unija od jedan do plus beskonačno.",
+     "Pazi: kad deliš ili množiš minusom, znak se okreće. Minus dva iks veće od šest, pa je iks manje od minus tri."
+    ]
+   },
+   {
+    "title": "5. Знаци на линијама",
+    "img": "slike/lekcija2-5.png",
+    "lines": [
+     "Знаци на линијама",
+     "x − a : − − − (a) + + +",
+     "−x + a : + + + (a) − − −",
+     "ax² + bx + c , a > 0 : + − +",
+     "a < 0 : − + −",
+     "D < 0 : свуда знак од a",
+     "(x − a)² , (x − a)⁴ : + + +",
+     "(x − a)³ : као x − a",
+     "eᴬ , √… , позитиван број : +",
+     "негативан број : −",
+     "ln x : − на (0, 1) , + на (1, +∞)",
+     "последњи ред: помножи знакове",
+     "паран број минуса → + , непаран → −",
+     "усправна линија у свакој нули"
+    ],
+    "say": [
+     "Znaci na linijama u tablici znakova.",
+     "Iks minus a: na crtu piši minus, minus, minus do a, a posle plus, plus, plus. Desno od nule je uvek znak broja ispred iksa.",
+     "Minus iks plus a: ispred iksa je minus, pa je desno minus. Piši plus, plus, plus do a, posle minus, minus, minus.",
+     "Kvadratni izraz, kad je ispred iks na kvadrat plus: crtaj parabolu. Levo od prve nule plus, između nula minus, desno od druge nule plus.",
+     "Kad je ispred iks na kvadrat minus, parabola je naopako: minus, plus, minus.",
+     "Kad kvadratni izraz nema nule, svuda je znak broja ispred iks na kvadrat.",
+     "Zagrada na kvadrat ili na četvrti, paran stepen: svuda plus, plus, plus.",
+     "Zagrada na treći, neparan stepen: znaci isti kao kod iks minus a.",
+     "E na nešto, koren i pozitivan broj: svuda plus.",
+     "Negativan broj, na primer minus šest: svuda minus.",
+     "Logaritam od iks: minus između nule i jedan, plus posle jedan, jer je logaritam od jedan nula.",
+     "Poslednji red: u svakoj koloni pomnoži sve znakove odozgo.",
+     "Ako u koloni ima paran broj minusa, rezultat je plus. Ako je neparan, rezultat je minus.",
+     "Uspravnu liniju povlačiš kroz svaku nulu i kroz svaku tačku koja nije u domenu."
+    ]
+   }
+  ]
  }
 ]
