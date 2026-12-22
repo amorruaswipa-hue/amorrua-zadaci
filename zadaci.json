@@ -217,5 +217,48 @@
    "slike/2026-12-22-test-1a-konv.png"
   ],
   "group": "1a-konv-tablica"
+ },
+ {
+  "id": "2026-12-22-1a-konv-bez-zagrada",
+  "created": 1797939802151,
+  "title": "1. а) конвексност (чита без заграда)",
+  "lines": [
+   "1. а) y = ln ((x − 1)/(x + 4)) — конвексност",
+   "D_f : x ∈ (−∞, −4) ∪ (1, +∞)",
+   "y' = 5/((x − 1)(x + 4)) = 5/(x² + 3x − 4)",
+   "y'' = (5' · (x² + 3x − 4) − 5 · (x² + 3x − 4)')/(x² + 3x − 4)²",
+   "y'' = (0 · (x² + 3x − 4) − 5 · (2x + 3))/(x² + 3x − 4)²",
+   "y'' = (−10x − 15)/(x² + 3x − 4)²",
+   "Таблица знакова",
+   "−10x − 15 = 0 , x = −3/2",
+   "−10x − 15 | + + + | −3/2 | − − −",
+   "(x² + 3x − 4)² | + + + + + +",
+   "последња црта: + | −4 ////// 1 | −",
+   "(−∞, −4): ∪ (1, +∞): ∩",
+   "y ∪ : x ∈ (−∞, −4)",
+   "y ∩ : x ∈ (1, +∞)",
+   "нема превојних тачака"
+  ],
+  "say": [
+   "Zadatak jedan a, konveksnost. Ipsilon jednako logaritam od iks minus jedan kroz iks plus četiri.",
+   "Domen: iks pripada od minus beskonačno do minus četiri, unija od jedan do plus beskonačno.",
+   "Ipsilon prim jednako pet kroz iks na kvadrat plus tri iks minus četiri.",
+   "Ipsilon sekund jednako: izvod od pet puta iks na kvadrat plus tri iks minus četiri, minus pet puta izvod od iks na kvadrat plus tri iks minus četiri, sve kroz iks na kvadrat plus tri iks minus četiri, na kvadrat.",
+   "Izvod od pet je nula, a izvod od iks na kvadrat plus tri iks minus četiri je dva iks plus tri.",
+   "Ipsilon sekund jednako minus deset iks minus petnaest, kroz iks na kvadrat plus tri iks minus četiri, na kvadrat.",
+   "Sada crtamo tablicu znakova.",
+   "Piši: minus deset iks minus petnaest jednako nula. Ispod toga piši: iks jednako minus tri polovine.",
+   "Pored toga crtaj dugu crtu. Na njoj piši plus, plus, plus sve do minus tri polovine, a posle minus tri polovine piši minus, minus, minus.",
+   "Ispod toga piši: zagrada iks na kvadrat plus tri iks minus četiri, zatvori zagradu, na kvadrat. Pored toga crtaj crtu i na njoj piši plus, plus, plus, plus.",
+   "Ispod toga crtaj dugu crtu. Na njoj obeleži minus četiri i jedan. Levo od minus četiri piši plus, desno od jedan piši minus. Deo od minus četiri do jedan precrtaj.",
+   "Ispod, od minus beskonačno do minus četiri, piši U. Od jedan do plus beskonačno piši obrnuto U.",
+   "Funkcija je konveksna za iks od minus beskonačno do minus četiri.",
+   "Funkcija je konkavna za iks od jedan do plus beskonačno.",
+   "Nema prevojnih tačaka."
+  ],
+  "imgs": [
+   "slike/2026-12-22-test-1a-konv.png"
+  ],
+  "group": "1a-konv-bez-zagrada"
  }
 ]
