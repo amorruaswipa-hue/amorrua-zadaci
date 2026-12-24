@@ -1508,5 +1508,36 @@
   "imgs": [
    "slike/2026-12-24-stepen-1.png"
   ]
+ },
+ {
+  "id": "2026-12-24-stepen-2",
+  "group": "stepeni-24-12-b",
+  "created": 1798133842410,
+  "title": "2. [(3/7 + 2/3 : 3/5) : (13 + 6/7)]^(−1/2)",
+  "lines": [
+   "[(3/7 + 2/3 : 3/5) : (13 + 6/7)]^(−1/2) =",
+   "= [(3/7 + 2/3 · 5/3) : 97/7]^(−1/2)",
+   "= [(3/7 + 10/9) : 97/7]^(−1/2)",
+   "= [(27/63 + 70/63) : 97/7]^(−1/2)",
+   "= [97/63 · 7/97]^(−1/2)",
+   "= [97/(9 · 7) · 7/97]^(−1/2)",
+   "= (1/9)^(−1/2)",
+   "= 9^(1/2)",
+   "= √9 = 3"
+  ],
+  "say": [
+   "Dva. Izračunati. Srednja zagrada, u njoj mala zagrada tri kroz sedam plus dva kroz tri podeljeno sa tri kroz pet, zatvorena zagrada, podeljeno sa zagrada trinaest plus šest kroz sedam, zatvorena zagrada, zatvorena srednja zagrada, na minus jedan kroz dva.",
+   "Jednako: srednja zagrada, u njoj mala zagrada tri kroz sedam plus dva kroz tri puta pet kroz tri, zatvorena zagrada, podeljeno sa devedeset sedam kroz sedam, zatvorena srednja zagrada, na minus jedan kroz dva.",
+   "Jednako: srednja zagrada, u njoj mala zagrada tri kroz sedam plus deset kroz devet, zatvorena zagrada, podeljeno sa devedeset sedam kroz sedam, zatvorena srednja zagrada, na minus jedan kroz dva.",
+   "Jednako: srednja zagrada, u njoj mala zagrada dvadeset sedam kroz šezdeset tri plus sedamdeset kroz šezdeset tri, zatvorena zagrada, podeljeno sa devedeset sedam kroz sedam, zatvorena srednja zagrada, na minus jedan kroz dva.",
+   "Jednako: srednja zagrada, devedeset sedam kroz šezdeset tri, puta sedam kroz devedeset sedam, zatvorena srednja zagrada, na minus jedan kroz dva.",
+   "Jednako: srednja zagrada, devedeset sedam kroz devet puta sedam, puta sedam kroz devedeset sedam, zatvorena srednja zagrada, na minus jedan kroz dva. Precrtaj devedeset sedam gore i dole, i precrtaj sedam gore i dole.",
+   "Jednako: zagrada jedan kroz devet, zatvorena zagrada, na minus jedan kroz dva.",
+   "Jednako devet na jedan kroz dva.",
+   "Jednako koren iz devet, jednako tri. Uokviri tri."
+  ],
+  "imgs": [
+   "slike/2026-12-24-stepen-2.png"
+  ]
  }
 ]
