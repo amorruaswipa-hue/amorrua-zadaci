@@ -1039,20 +1039,16 @@
     "lines": [
      "Mein Vorbild ist Max Verstappen.",
      "Er ist Formel-1-Fahrer und kommt aus den Niederlanden.",
-     "Max ist mutig, ehrgeizig und diszipliniert.",
-     "Er trainiert jeden Tag und gibt nie auf.",
-     "Er ist wichtig für mich.",
-     "Er zeigt mir: Mit harter Arbeit kann man seine Träume erreichen.",
-     "Von ihm habe ich gelernt, an mich selbst zu glauben."
+     "Er ist mutig und diszipliniert.",
+     "Er ist wichtig für mich, denn er gibt nie auf.",
+     "Ich habe von ihm gelernt: Man muss hart arbeiten."
     ],
     "say": [
      "Mein Vorbild ist Max Verstappen.",
      "Er ist Formel-1-Fahrer und kommt aus den Niederlanden.",
-     "Max ist mutig, ehrgeizig und diszipliniert.",
-     "Er trainiert jeden Tag und gibt nie auf.",
-     "Er ist wichtig für mich.",
-     "Er zeigt mir: Mit harter Arbeit kann man seine Träume erreichen.",
-     "Von ihm habe ich gelernt, an mich selbst zu glauben."
+     "Er ist mutig und diszipliniert.",
+     "Er ist wichtig für mich, denn er gibt nie auf.",
+     "Ich habe von ihm gelernt: Man muss hart arbeiten."
     ],
     "segs": [
      [
@@ -1071,35 +1067,21 @@
      ],
      [
       {
-       "t": "Max ist mutig, ehrgeizig und diszipliniert.",
+       "t": "Er ist mutig und diszipliniert.",
        "l": "de",
        "sp": 1
       }
      ],
      [
       {
-       "t": "Er trainiert jeden Tag und gibt nie auf.",
+       "t": "Er ist wichtig für mich, denn er gibt nie auf.",
        "l": "de",
        "sp": 1
       }
      ],
      [
       {
-       "t": "Er ist wichtig für mich.",
-       "l": "de",
-       "sp": 1
-      }
-     ],
-     [
-      {
-       "t": "Er zeigt mir: Mit harter Arbeit kann man seine Träume erreichen.",
-       "l": "de",
-       "sp": 1
-      }
-     ],
-     [
-      {
-       "t": "Von ihm habe ich gelernt, an mich selbst zu glauben.",
+       "t": "Ich habe von ihm gelernt: Man muss hart arbeiten.",
        "l": "de",
        "sp": 1
       }
