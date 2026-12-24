@@ -1127,11 +1127,11 @@
      "Wie groß ist deine Familie? → Ich habe eine kleine Familie.",
      "Hast du Geschwister? → Ich habe eine Schwester.",
      "Was sind deine Hobbys? → Meine Hobbys sind Basketball, Malen und Musik.",
-     "Was machst du in deiner Freizeit? → In meiner Freizeit spiele ich gern Basketball und male. Ich treffe mich gern mit Freunden.",
+     "Was machst du in deiner Freizeit? → Ich spiele gern Basketball.",
      "Wofür interessierst du dich? → Ich interessiere mich für Formel 1 und Fußball.",
      "Hörst du gern Musik? → Ja, ich höre gern Musik, besonders Linkin Park.",
      "Liest du gern? → Ja, ich lese gern Bücher.",
-     "Was ist dein Traum? → Mein Traum ist es, in Deutschland zu studieren.",
+     "Was ist dein Traum für die Zukunft? → Ich möchte Programmierer werden.",
      "Was möchtest du in der Zukunft machen? → In der Zukunft will ich viel reisen.",
      "Was ist dein Ziel? → Mein Ziel ist es, gut Deutsch zu sprechen."
     ],
@@ -1146,11 +1146,11 @@
      "Wie groß ist deine Familie? Ich habe eine kleine Familie.",
      "Hast du Geschwister? Ich habe eine Schwester.",
      "Was sind deine Hobbys? Meine Hobbys sind Basketball, Malen und Musik.",
-     "Was machst du in deiner Freizeit? In meiner Freizeit spiele ich gern Basketball und male. Ich treffe mich gern mit Freunden.",
+     "Was machst du in deiner Freizeit? Ich spiele gern Basketball.",
      "Wofür interessierst du dich? Ich interessiere mich für Formel 1 und Fußball.",
      "Hörst du gern Musik? Ja, ich höre gern Musik, besonders Linkin Park.",
      "Liest du gern? Ja, ich lese gern Bücher.",
-     "Was ist dein Traum? Mein Traum ist es, in Deutschland zu studieren.",
+     "Was ist dein Traum für die Zukunft? Ich möchte Programmierer werden.",
      "Was möchtest du in der Zukunft machen? In der Zukunft will ich viel reisen.",
      "Was ist dein Ziel? Mein Ziel ist es, gut Deutsch zu sprechen."
     ],
@@ -1271,7 +1271,7 @@
        "l": "de"
       },
       {
-       "t": "In meiner Freizeit spiele ich gern Basketball und male. Ich treffe mich gern mit Freunden.",
+       "t": "Ich spiele gern Basketball.",
        "l": "de",
        "sp": 1
       }
@@ -1311,11 +1311,11 @@
      ],
      [
       {
-       "t": "Was ist dein Traum?",
+       "t": "Was ist dein Traum für die Zukunft?",
        "l": "de"
       },
       {
-       "t": "Mein Traum ist es, in Deutschland zu studieren.",
+       "t": "Ich möchte Programmierer werden.",
        "l": "de",
        "sp": 1
       }
