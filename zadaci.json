@@ -1024,5 +1024,445 @@
   "imgs": [
    "slike/k22-1-ispravka.png"
   ]
+ },
+ {
+  "id": "deutsch-test-1",
+  "group": "deutsch-test",
+  "kind": "lesson",
+  "created": 1797958159933,
+  "groupTitle": "Deutsch: test (5 zadataka)",
+  "title": "Deutsch: test (5 zadataka)",
+  "sections": [
+   {
+    "title": "Mein Vorbild",
+    "intro": "Zadatak jedan. Mein Vorbild.",
+    "lines": [
+     "Mein Vorbild ist Max Verstappen.",
+     "Er ist Formel-1-Fahrer und kommt aus den Niederlanden.",
+     "Max ist mutig, ehrgeizig und diszipliniert.",
+     "Er trainiert jeden Tag und gibt nie auf.",
+     "Er ist wichtig für mich.",
+     "Er zeigt mir: Mit harter Arbeit kann man seine Träume erreichen.",
+     "Von ihm habe ich gelernt, an mich selbst zu glauben."
+    ],
+    "say": [
+     "Mein Vorbild ist Max Verstappen.",
+     "Er ist Formel-1-Fahrer und kommt aus den Niederlanden.",
+     "Max ist mutig, ehrgeizig und diszipliniert.",
+     "Er trainiert jeden Tag und gibt nie auf.",
+     "Er ist wichtig für mich.",
+     "Er zeigt mir: Mit harter Arbeit kann man seine Träume erreichen.",
+     "Von ihm habe ich gelernt, an mich selbst zu glauben."
+    ],
+    "segs": [
+     [
+      {
+       "t": "Mein Vorbild ist Max Verstappen.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Er ist Formel-1-Fahrer und kommt aus den Niederlanden.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Max ist mutig, ehrgeizig und diszipliniert.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Er trainiert jeden Tag und gibt nie auf.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Er ist wichtig für mich.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Er zeigt mir: Mit harter Arbeit kann man seine Träume erreichen.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Von ihm habe ich gelernt, an mich selbst zu glauben.",
+       "l": "de",
+       "sp": 1
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Sich vorstellen",
+    "intro": "Zadatak dva. Sich vorstellen.",
+    "lines": [
+     "Wie heißt du? → Ich heiße Milutin.",
+     "Wie alt bist du? → Ich bin 18 Jahre alt.",
+     "Woher kommst du? → Ich komme aus Serbien.",
+     "Wo wohnst du? → Ich wohne in Jagodina.",
+     "Wie lange wohnst du dort? → Ich lebe seit 18 Jahren in Jagodina.",
+     "Ist das eine große oder kleine Stadt? → Jagodina ist eine kleine Stadt.",
+     "Wohnst du im Zentrum? → Ich wohne im Zentrum.",
+     "Wie groß ist deine Familie? → Ich habe eine kleine Familie.",
+     "Hast du Geschwister? → Ich habe eine Schwester.",
+     "Was sind deine Hobbys? → Meine Hobbys sind Basketball, Malen und Musik.",
+     "Was machst du in deiner Freizeit? → In meiner Freizeit spiele ich gern Basketball und male. Ich treffe mich gern mit Freunden.",
+     "Wofür interessierst du dich? → Ich interessiere mich für Formel 1 und Fußball.",
+     "Hörst du gern Musik? → Ja, ich höre gern Musik, besonders Linkin Park.",
+     "Liest du gern? → Ja, ich lese gern Bücher.",
+     "Was ist dein Traum? → Mein Traum ist es, in Deutschland zu studieren.",
+     "Was möchtest du in der Zukunft machen? → In der Zukunft will ich viel reisen.",
+     "Was ist dein Ziel? → Mein Ziel ist es, gut Deutsch zu sprechen."
+    ],
+    "say": [
+     "Wie heißt du? Ich heiße Milutin.",
+     "Wie alt bist du? Ich bin 18 Jahre alt.",
+     "Woher kommst du? Ich komme aus Serbien.",
+     "Wo wohnst du? Ich wohne in Jagodina.",
+     "Wie lange wohnst du dort? Ich lebe seit 18 Jahren in Jagodina.",
+     "Ist das eine große oder kleine Stadt? Jagodina ist eine kleine Stadt.",
+     "Wohnst du im Zentrum? Ich wohne im Zentrum.",
+     "Wie groß ist deine Familie? Ich habe eine kleine Familie.",
+     "Hast du Geschwister? Ich habe eine Schwester.",
+     "Was sind deine Hobbys? Meine Hobbys sind Basketball, Malen und Musik.",
+     "Was machst du in deiner Freizeit? In meiner Freizeit spiele ich gern Basketball und male. Ich treffe mich gern mit Freunden.",
+     "Wofür interessierst du dich? Ich interessiere mich für Formel 1 und Fußball.",
+     "Hörst du gern Musik? Ja, ich höre gern Musik, besonders Linkin Park.",
+     "Liest du gern? Ja, ich lese gern Bücher.",
+     "Was ist dein Traum? Mein Traum ist es, in Deutschland zu studieren.",
+     "Was möchtest du in der Zukunft machen? In der Zukunft will ich viel reisen.",
+     "Was ist dein Ziel? Mein Ziel ist es, gut Deutsch zu sprechen."
+    ],
+    "segs": [
+     [
+      {
+       "t": "Wie heißt du?",
+       "l": "de"
+      },
+      {
+       "t": "Ich heiße Milutin.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Wie alt bist du?",
+       "l": "de"
+      },
+      {
+       "t": "Ich bin 18 Jahre alt.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Woher kommst du?",
+       "l": "de"
+      },
+      {
+       "t": "Ich komme aus Serbien.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Wo wohnst du?",
+       "l": "de"
+      },
+      {
+       "t": "Ich wohne in Jagodina.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Wie lange wohnst du dort?",
+       "l": "de"
+      },
+      {
+       "t": "Ich lebe seit 18 Jahren in Jagodina.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Ist das eine große oder kleine Stadt?",
+       "l": "de"
+      },
+      {
+       "t": "Jagodina ist eine kleine Stadt.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Wohnst du im Zentrum?",
+       "l": "de"
+      },
+      {
+       "t": "Ich wohne im Zentrum.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Wie groß ist deine Familie?",
+       "l": "de"
+      },
+      {
+       "t": "Ich habe eine kleine Familie.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Hast du Geschwister?",
+       "l": "de"
+      },
+      {
+       "t": "Ich habe eine Schwester.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Was sind deine Hobbys?",
+       "l": "de"
+      },
+      {
+       "t": "Meine Hobbys sind Basketball, Malen und Musik.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Was machst du in deiner Freizeit?",
+       "l": "de"
+      },
+      {
+       "t": "In meiner Freizeit spiele ich gern Basketball und male. Ich treffe mich gern mit Freunden.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Wofür interessierst du dich?",
+       "l": "de"
+      },
+      {
+       "t": "Ich interessiere mich für Formel 1 und Fußball.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Hörst du gern Musik?",
+       "l": "de"
+      },
+      {
+       "t": "Ja, ich höre gern Musik, besonders Linkin Park.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Liest du gern?",
+       "l": "de"
+      },
+      {
+       "t": "Ja, ich lese gern Bücher.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Was ist dein Traum?",
+       "l": "de"
+      },
+      {
+       "t": "Mein Traum ist es, in Deutschland zu studieren.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Was möchtest du in der Zukunft machen?",
+       "l": "de"
+      },
+      {
+       "t": "In der Zukunft will ich viel reisen.",
+       "l": "de",
+       "sp": 1
+      }
+     ],
+     [
+      {
+       "t": "Was ist dein Ziel?",
+       "l": "de"
+      },
+      {
+       "t": "Mein Ziel ist es, gut Deutsch zu sprechen.",
+       "l": "de",
+       "sp": 1
+      }
+     ]
+    ]
+   },
+   {
+    "title": "weil, denn",
+    "intro": "Zadatak tri. Weil i denn.",
+    "lines": [
+     "Prvi korak. Prepiši prvu rečenicu i stavi zarez.",
+     "Varijanta sa denn. Napiši denn i prepiši drugu rečenicu bez ikakve promene.",
+     "Varijanta sa weil. Napiši weil, prepiši drugu rečenicu, a glagol stavi na sam kraj."
+    ],
+    "say": [
+     "Prvi korak. Prepiši prvu rečenicu i stavi zarez.",
+     "Varijanta sa denn. Napiši denn i prepiši drugu rečenicu bez ikakve promene.",
+     "Varijanta sa weil. Napiši weil, prepiši drugu rečenicu, a glagol stavi na sam kraj."
+    ],
+    "segs": [
+     [
+      {
+       "t": "Prvi korak. Prepiši prvu rečenicu i stavi zarez.",
+       "l": "sr"
+      }
+     ],
+     [
+      {
+       "t": "Varijanta sa denn. Napiši denn i prepiši drugu rečenicu bez ikakve promene.",
+       "l": "sr"
+      }
+     ],
+     [
+      {
+       "t": "Varijanta sa weil. Napiši weil, prepiši drugu rečenicu, a glagol stavi na sam kraj.",
+       "l": "sr"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "Umformen",
+    "intro": "Zadatak četiri. Umformen.",
+    "lines": [
+     "Tabela, grupa A. Denn i aber: glagol je na drugom mestu, normalno.",
+     "Tabela, grupa B. Deshalb, deswegen i trotzdem: glagol ide odmah posle konektora.",
+     "Tabela, grupa C. Weil, wenn, dass, obwohl, damit i als: glagol ide na kraj.",
+     "Postupak, korak jedan. Izbaci stari veznik i vrati glagol na drugo mesto.",
+     "Korak dva. Delovi rečenice zamene mesta.",
+     "Korak tri. Stavi zarez i novi veznik.",
+     "Korak četiri. Glagol stavi tamo gde ga traži tabela."
+    ],
+    "say": [
+     "Tabela, grupa A. Denn i aber: glagol je na drugom mestu, normalno.",
+     "Tabela, grupa B. Deshalb, deswegen i trotzdem: glagol ide odmah posle konektora.",
+     "Tabela, grupa C. Weil, wenn, dass, obwohl, damit i als: glagol ide na kraj.",
+     "Postupak, korak jedan. Izbaci stari veznik i vrati glagol na drugo mesto.",
+     "Korak dva. Delovi rečenice zamene mesta.",
+     "Korak tri. Stavi zarez i novi veznik.",
+     "Korak četiri. Glagol stavi tamo gde ga traži tabela."
+    ],
+    "segs": [
+     [
+      {
+       "t": "Tabela, grupa A. Denn i aber: glagol je na drugom mestu, normalno.",
+       "l": "sr"
+      }
+     ],
+     [
+      {
+       "t": "Tabela, grupa B. Deshalb, deswegen i trotzdem: glagol ide odmah posle konektora.",
+       "l": "sr"
+      }
+     ],
+     [
+      {
+       "t": "Tabela, grupa C. Weil, wenn, dass, obwohl, damit i als: glagol ide na kraj.",
+       "l": "sr"
+      }
+     ],
+     [
+      {
+       "t": "Postupak, korak jedan. Izbaci stari veznik i vrati glagol na drugo mesto.",
+       "l": "sr"
+      }
+     ],
+     [
+      {
+       "t": "Korak dva. Delovi rečenice zamene mesta.",
+       "l": "sr"
+      }
+     ],
+     [
+      {
+       "t": "Korak tri. Stavi zarez i novi veznik.",
+       "l": "sr"
+      }
+     ],
+     [
+      {
+       "t": "Korak četiri. Glagol stavi tamo gde ga traži tabela.",
+       "l": "sr"
+      }
+     ]
+    ]
+   },
+   {
+    "title": "wenn oder als",
+    "intro": "Zadatak pet. Wenn ili als.",
+    "lines": [
+     "ALS: Als ide uz ove reči: war, waren, hatte, hatten. Kam, ging, fuhr, sah, anrief, wurde. Glagol koji se završava na te ili ten. Gestern, letzten, letztes, letzte, damals, früher. Als Kind, klein, Jahre alt, das erste Mal.",
+     "WENN: Wenn ide uz ove reči: immer, jedes Mal, oft, manchmal, i ovo uvek ima prednost. Morgen, nächste, später, bald. Bin, bist, ist, habe, hast, hat. I sve ostalo, kad ne nađeš nijednu reč za als."
+    ],
+    "say": [
+     "Als ide uz ove reči: war, waren, hatte, hatten. Kam, ging, fuhr, sah, anrief, wurde. Glagol koji se završava na te ili ten. Gestern, letzten, letztes, letzte, damals, früher. Als Kind, klein, Jahre alt, das erste Mal.",
+     "Wenn ide uz ove reči: immer, jedes Mal, oft, manchmal, i ovo uvek ima prednost. Morgen, nächste, später, bald. Bin, bist, ist, habe, hast, hat. I sve ostalo, kad ne nađeš nijednu reč za als."
+    ],
+    "segs": [
+     [
+      {
+       "t": "Als ide uz ove reči: war, waren, hatte, hatten. Kam, ging, fuhr, sah, anrief, wurde. Glagol koji se završava na te ili ten. Gestern, letzten, letztes, letzte, damals, früher. Als Kind, klein, Jahre alt, das erste Mal.",
+       "l": "sr"
+      }
+     ],
+     [
+      {
+       "t": "Wenn ide uz ove reči: immer, jedes Mal, oft, manchmal, i ovo uvek ima prednost. Morgen, nächste, später, bald. Bin, bist, ist, habe, hast, hat. I sve ostalo, kad ne nađeš nijednu reč za als.",
+       "l": "sr"
+      }
+     ]
+    ]
+   }
+  ]
  }
 ]
