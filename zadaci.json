@@ -1029,13 +1029,13 @@
   "id": "deutsch-test-1",
   "group": "deutsch-test",
   "kind": "lesson",
-  "created": 1797958159933,
+  "created": 1797958159934,
   "groupTitle": "Deutsch: test (5 zadataka)",
   "title": "Deutsch: test (5 zadataka)",
   "sections": [
    {
     "title": "Mein Vorbild",
-    "intro": "Zadatak jedan. Mein Vorbild.",
+    "intro": "Aufgabe eins. Mein Vorbild.",
     "lines": [
      "Mein Vorbild ist Max Verstappen.",
      "Er ist Formel-1-Fahrer und kommt aus den Niederlanden.",
@@ -1104,11 +1104,18 @@
        "sp": 1
       }
      ]
+    ],
+    "introSegs": [
+     {
+      "t": "Aufgabe eins. Mein Vorbild.",
+      "l": "de",
+      "w": false
+     }
     ]
    },
    {
     "title": "Sich vorstellen",
-    "intro": "Zadatak dva. Sich vorstellen.",
+    "intro": "Aufgabe zwei. Sich vorstellen.",
     "lines": [
      "Wie heißt du? → Ich heiße Milutin.",
      "Wie alt bist du? → Ich bin 18 Jahre alt.",
@@ -1335,6 +1342,13 @@
        "sp": 1
       }
      ]
+    ],
+    "introSegs": [
+     {
+      "t": "Aufgabe zwei. Sich vorstellen.",
+      "l": "de",
+      "w": false
+     }
     ]
    },
    {
@@ -1369,6 +1383,13 @@
        "l": "sr"
       }
      ]
+    ],
+    "introSegs": [
+     {
+      "t": "Zadatak tri. Weil i denn.",
+      "l": "sr",
+      "w": false
+     }
     ]
    },
    {
@@ -1435,6 +1456,13 @@
        "l": "sr"
       }
      ]
+    ],
+    "introSegs": [
+     {
+      "t": "Zadatak četiri. Umformen.",
+      "l": "sr",
+      "w": false
+     }
     ]
    },
    {
@@ -1461,6 +1489,13 @@
        "l": "sr"
       }
      ]
+    ],
+    "introSegs": [
+     {
+      "t": "Zadatak pet. Wenn ili als.",
+      "l": "sr",
+      "w": false
+     }
     ]
    }
   ]
