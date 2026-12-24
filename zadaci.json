@@ -1132,7 +1132,7 @@
      "Hörst du gern Musik? → Ja, ich höre gern Musik, besonders Linkin Park.",
      "Liest du gern? → Ja, ich lese gern Bücher.",
      "Was ist dein Traum für die Zukunft? → Ich möchte Programmierer werden.",
-     "Was möchtest du in der Zukunft machen? → In der Zukunft will ich viel reisen.",
+     "Was möchtest du in der Zukunft machen? → Ich möchte Programmierer werden.",
      "Was ist dein Ziel? → Mein Ziel ist es, gut Deutsch zu sprechen."
     ],
     "say": [
@@ -1151,7 +1151,7 @@
      "Hörst du gern Musik? Ja, ich höre gern Musik, besonders Linkin Park.",
      "Liest du gern? Ja, ich lese gern Bücher.",
      "Was ist dein Traum für die Zukunft? Ich möchte Programmierer werden.",
-     "Was möchtest du in der Zukunft machen? In der Zukunft will ich viel reisen.",
+     "Was möchtest du in der Zukunft machen? Ich möchte Programmierer werden.",
      "Was ist dein Ziel? Mein Ziel ist es, gut Deutsch zu sprechen."
     ],
     "segs": [
@@ -1326,7 +1326,7 @@
        "l": "de"
       },
       {
-       "t": "In der Zukunft will ich viel reisen.",
+       "t": "Ich möchte Programmierer werden.",
        "l": "de",
        "sp": 1
       }
