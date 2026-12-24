@@ -1356,13 +1356,11 @@
     "intro": "Zadatak tri. Weil i denn.",
     "lines": [
      "Prvi korak. Prepiši prvu rečenicu i stavi zarez.",
-     "Varijanta sa denn. Napiši denn i prepiši drugu rečenicu bez ikakve promene.",
-     "Varijanta sa weil. Napiši weil, prepiši drugu rečenicu, a glagol stavi na sam kraj."
+     "Varijanta sa denn. Napiši denn i prepiši drugu rečenicu bez ikakve promene. Varijanta sa weil. Napiši weil, prepiši drugu rečenicu, a glagol stavi na sam kraj."
     ],
     "say": [
      "Prvi korak. Prepiši prvu rečenicu i stavi zarez.",
-     "Varijanta sa denn. Napiši denn i prepiši drugu rečenicu bez ikakve promene.",
-     "Varijanta sa weil. Napiši weil, prepiši drugu rečenicu, a glagol stavi na sam kraj."
+     "Varijanta sa denn. Napiši denn i prepiši drugu rečenicu bez ikakve promene. Varijanta sa weil. Napiši weil, prepiši drugu rečenicu, a glagol stavi na sam kraj."
     ],
     "segs": [
      [
@@ -1373,13 +1371,7 @@
      ],
      [
       {
-       "t": "Varijanta sa denn. Napiši denn i prepiši drugu rečenicu bez ikakve promene.",
-       "l": "sr"
-      }
-     ],
-     [
-      {
-       "t": "Varijanta sa weil. Napiši weil, prepiši drugu rečenicu, a glagol stavi na sam kraj.",
+       "t": "Varijanta sa denn. Napiši denn i prepiši drugu rečenicu bez ikakve promene. Varijanta sa weil. Napiši weil, prepiši drugu rečenicu, a glagol stavi na sam kraj.",
        "l": "sr"
       }
      ]
@@ -1396,18 +1388,14 @@
     "title": "Umformen",
     "intro": "Zadatak četiri. Umformen.",
     "lines": [
-     "Tabela, grupa A. Denn i aber: glagol je na drugom mestu, normalno.",
-     "Tabela, grupa B. Deshalb, deswegen i trotzdem: glagol ide odmah posle konektora.",
-     "Tabela, grupa C. Weil, wenn, dass, obwohl, damit i als: glagol ide na kraj.",
+     "Tabela, grupa A. Denn i aber: glagol je na drugom mestu, normalno. Tabela, grupa B. Deshalb, deswegen i trotzdem: glagol ide odmah posle konektora. Tabela, grupa C. Weil, wenn, dass, obwohl, damit i als: glagol ide na kraj.",
      "Postupak, korak jedan. Izbaci stari veznik i vrati glagol na drugo mesto.",
      "Korak dva. Delovi rečenice zamene mesta.",
      "Korak tri. Stavi zarez i novi veznik.",
      "Korak četiri. Glagol stavi tamo gde ga traži tabela."
     ],
     "say": [
-     "Tabela, grupa A. Denn i aber: glagol je na drugom mestu, normalno.",
-     "Tabela, grupa B. Deshalb, deswegen i trotzdem: glagol ide odmah posle konektora.",
-     "Tabela, grupa C. Weil, wenn, dass, obwohl, damit i als: glagol ide na kraj.",
+     "Tabela, grupa A. Denn i aber: glagol je na drugom mestu, normalno. Tabela, grupa B. Deshalb, deswegen i trotzdem: glagol ide odmah posle konektora. Tabela, grupa C. Weil, wenn, dass, obwohl, damit i als: glagol ide na kraj.",
      "Postupak, korak jedan. Izbaci stari veznik i vrati glagol na drugo mesto.",
      "Korak dva. Delovi rečenice zamene mesta.",
      "Korak tri. Stavi zarez i novi veznik.",
@@ -1416,19 +1404,7 @@
     "segs": [
      [
       {
-       "t": "Tabela, grupa A. Denn i aber: glagol je na drugom mestu, normalno.",
-       "l": "sr"
-      }
-     ],
-     [
-      {
-       "t": "Tabela, grupa B. Deshalb, deswegen i trotzdem: glagol ide odmah posle konektora.",
-       "l": "sr"
-      }
-     ],
-     [
-      {
-       "t": "Tabela, grupa C. Weil, wenn, dass, obwohl, damit i als: glagol ide na kraj.",
+       "t": "Tabela, grupa A. Denn i aber: glagol je na drugom mestu, normalno. Tabela, grupa B. Deshalb, deswegen i trotzdem: glagol ide odmah posle konektora. Tabela, grupa C. Weil, wenn, dass, obwohl, damit i als: glagol ide na kraj.",
        "l": "sr"
       }
      ],
