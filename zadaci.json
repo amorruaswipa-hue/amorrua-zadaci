@@ -1475,5 +1475,38 @@
     ]
    }
   ]
+ },
+ {
+  "id": "2026-12-24-stepen-1",
+  "group": "stepeni-24-12",
+  "created": 1798133044138,
+  "title": "1. ((3/16 : (8 + 1/3) + 1/25)^(−1/4) − 1)^(−4)",
+  "lines": [
+   "((3/16 : (8 + 1/3) + 1/25)^(−1/4) − 1)^(−4) =",
+   "= ((3/16 : 25/3 + 1/25)^(−1/4) − 1)^(−4)",
+   "= ((3/16 · 3/25 + 1/25)^(−1/4) − 1)^(−4)",
+   "= ((9/400 + 16/400)^(−1/4) − 1)^(−4)",
+   "= ((25/400)^(−1/4) − 1)^(−4)",
+   "= ((1/16)^(−1/4) − 1)^(−4)",
+   "= (16^(1/4) − 1)^(−4)",
+   "= (⁴√16 − 1)^(−4)",
+   "= (2 − 1)^(−4)",
+   "= 1^(−4) = 1"
+  ],
+  "say": [
+   "Jedan. Izračunati. Velika zagrada, u njoj mala zagrada tri kroz šesnaest podeljeno sa zagrada osam plus jedan kroz tri, zatvorena zagrada, plus jedan kroz dvadeset pet, zatvorena zagrada, na minus jedan kroz četiri, minus jedan, zatvorena velika zagrada, na minus četiri.",
+   "Jednako: velika zagrada, u njoj mala zagrada tri kroz šesnaest podeljeno sa dvadeset pet kroz tri, plus jedan kroz dvadeset pet, zatvorena zagrada, na minus jedan kroz četiri, minus jedan, zatvorena velika zagrada, na minus četiri.",
+   "Jednako: velika zagrada, u njoj mala zagrada tri kroz šesnaest puta tri kroz dvadeset pet, plus jedan kroz dvadeset pet, zatvorena zagrada, na minus jedan kroz četiri, minus jedan, zatvorena velika zagrada, na minus četiri.",
+   "Jednako: velika zagrada, u njoj mala zagrada devet kroz četiristo plus šesnaest kroz četiristo, zatvorena zagrada, na minus jedan kroz četiri, minus jedan, zatvorena velika zagrada, na minus četiri.",
+   "Jednako: velika zagrada, u njoj mala zagrada dvadeset pet kroz četiristo, zatvorena zagrada, na minus jedan kroz četiri, minus jedan, zatvorena velika zagrada, na minus četiri.",
+   "Jednako: velika zagrada, u njoj mala zagrada jedan kroz šesnaest, zatvorena zagrada, na minus jedan kroz četiri, minus jedan, zatvorena velika zagrada, na minus četiri.",
+   "Jednako: zagrada šesnaest na jedan kroz četiri, minus jedan, zatvorena zagrada, na minus četiri.",
+   "Jednako: zagrada četvrti koren iz šesnaest, minus jedan, zatvorena zagrada, na minus četiri.",
+   "Jednako: zagrada dva minus jedan, zatvorena zagrada, na minus četiri.",
+   "Jednako jedan na minus četiri, jednako jedan. Uokviri jedan."
+  ],
+  "imgs": [
+   "slike/2026-12-24-stepen-1.png"
+  ]
  }
 ]
