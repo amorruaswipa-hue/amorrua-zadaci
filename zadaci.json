@@ -1634,5 +1634,131 @@
   "imgs": [
    "slike/2026-12-25-izraz-1b.png"
   ]
+ },
+ {
+  "id": "2026-12-25-polinomi-1",
+  "group": "polinomi-25-12",
+  "created": 1798204549565,
+  "title": "1. (x²/(x²−y²) − x²y/(x²+y²)·(x/(xy+y²) + y/(x²+xy))) : y/(x−y)",
+  "lines": [
+   "(x²/(x²−y²) − x²y/(x²+y²)·(x/(xy+y²) + y/(x²+xy))) : y/(x−y) =",
+   "= (x²/((x−y)(x+y)) − x²y/(x²+y²)·(x/(y(x+y)) + y/(x(x+y))))·(x−y)/y",
+   "= (x²/((x−y)(x+y)) − x²y/(x²+y²)·(x·x+y·y)/(xy(x+y)))·(x−y)/y",
+   "= (x²/((x−y)(x+y)) − x²y/(x²+y²)·(x²+y²)/(xy(x+y)))·(x−y)/y",
+   "= (x²/((x−y)(x+y)) − x/(x+y))·(x−y)/y",
+   "= (x² − x(x−y))/((x−y)(x+y))·(x−y)/y",
+   "= (x² − x² + xy)/((x−y)(x+y))·(x−y)/y",
+   "= xy/((x−y)(x+y))·(x−y)/y",
+   "= x/(x+y)",
+   "za x = 0,75 i y = −1,5:",
+   "x/(x+y) = 0,75/(0,75 + (−1,5)) = 0,75/(−0,75) = −1",
+   "uslov: x ≠ 0, y ≠ 0, x ≠ y, x ≠ −y"
+  ],
+  "say": [
+   "Jedan. Uprostiti izraz. Velika zagrada, iks na kvadrat kroz iks na kvadrat minus ipsilon na kvadrat, minus iks na kvadrat ipsilon kroz iks na kvadrat plus ipsilon na kvadrat, puta zagrada, iks kroz iks ipsilon plus ipsilon na kvadrat, plus ipsilon kroz iks na kvadrat plus iks ipsilon, zatvorena zagrada, zatvorena velika zagrada, podeljeno sa ipsilon kroz iks minus ipsilon.",
+   "Jednako: velika zagrada, razlomak, gore iks na kvadrat, dole zagrada iks minus ipsilon zatvorena zagrada, puta zagrada iks plus ipsilon zatvorena zagrada, minus iks na kvadrat ipsilon kroz iks na kvadrat plus ipsilon na kvadrat, puta zagrada, razlomak, gore iks, dole ipsilon puta zagrada iks plus ipsilon zatvorena zagrada, plus razlomak, gore ipsilon, dole iks puta zagrada iks plus ipsilon zatvorena zagrada, zatvorena zagrada, zatvorena velika zagrada, puta iks minus ipsilon kroz ipsilon.",
+   "Jednako: velika zagrada, prvi razlomak prepiši, minus iks na kvadrat ipsilon kroz iks na kvadrat plus ipsilon na kvadrat, puta razlomak, gore iks puta iks plus ipsilon puta ipsilon, dole iks ipsilon puta zagrada iks plus ipsilon zatvorena zagrada, zatvorena velika zagrada, puta iks minus ipsilon kroz ipsilon.",
+   "Jednako: velika zagrada, prvi razlomak prepiši, minus iks na kvadrat ipsilon kroz iks na kvadrat plus ipsilon na kvadrat, puta razlomak, gore iks na kvadrat plus ipsilon na kvadrat, dole iks ipsilon puta zagrada iks plus ipsilon zatvorena zagrada, zatvorena velika zagrada, puta iks minus ipsilon kroz ipsilon. Precrtaj iks na kvadrat plus ipsilon na kvadrat gore i dole. Precrtaj iks na kvadrat i iks, ostaje iks gore. Precrtaj ipsilon gore i dole.",
+   "Jednako: velika zagrada, prvi razlomak prepiši, minus iks kroz iks plus ipsilon, zatvorena velika zagrada, puta iks minus ipsilon kroz ipsilon.",
+   "Jednako: razlomak, gore iks na kvadrat minus iks puta zagrada iks minus ipsilon zatvorena zagrada, dole zagrada iks minus ipsilon zatvorena zagrada, puta zagrada iks plus ipsilon zatvorena zagrada, puta iks minus ipsilon kroz ipsilon.",
+   "Jednako: razlomak, gore iks na kvadrat minus iks na kvadrat plus iks ipsilon, dole prepiši, puta iks minus ipsilon kroz ipsilon. Precrtaj iks na kvadrat i minus iks na kvadrat.",
+   "Jednako: razlomak, gore iks ipsilon, dole zagrada iks minus ipsilon zatvorena zagrada, puta zagrada iks plus ipsilon zatvorena zagrada, puta iks minus ipsilon kroz ipsilon. Precrtaj iks minus ipsilon gore i dole. Precrtaj ipsilon gore i dole.",
+   "Jednako iks kroz iks plus ipsilon.",
+   "Za iks jednako nula zarez sedamdeset pet i ipsilon jednako minus jedan zarez pet.",
+   "Iks kroz iks plus ipsilon, jednako razlomak, gore nula zarez sedamdeset pet, dole nula zarez sedamdeset pet plus zagrada minus jedan zarez pet zatvorena zagrada, jednako nula zarez sedamdeset pet kroz minus nula zarez sedamdeset pet, jednako minus jedan. Uokviri minus jedan.",
+   "Uslov: iks različito od nule, ipsilon različito od nule, iks različito od ipsilon, iks različito od minus ipsilon."
+  ],
+  "imgs": [
+   "slike/2026-12-25-polinomi-1.png"
+  ]
+ },
+ {
+  "id": "2026-12-25-polinomi-2",
+  "group": "polinomi-25-12",
+  "created": 1798204549566,
+  "title": "2. ((a+1)/(a²−4) + (1−a²)/(a³+8)) : 1/((a−1)²+3)",
+  "lines": [
+   "((a+1)/(a²−4) + (1−a²)/(a³+8)) : 1/((a−1)²+3) =",
+   "= ((a+1)/((a−2)(a+2)) + (1−a)(1+a)/((a+2)(a²−2a+4))) : 1/(a²−2a+1+3)",
+   "= ((a+1)(a²−2a+4) + (1−a)(1+a)(a−2))/((a−2)(a+2)(a²−2a+4))·(a²−2a+4)",
+   "= (a+1)[a²−2a+4 + (1−a)(a−2)]/((a−2)(a+2)(a²−2a+4))·(a²−2a+4)",
+   "= (a+1)(a²−2a+4 + a−2−a²+2a)/((a−2)(a+2))",
+   "= (a+1)(a+2)/((a−2)(a+2))",
+   "= (a+1)/(a−2)",
+   "uslov: a ≠ 2, a ≠ −2"
+  ],
+  "say": [
+   "Dva. Velika zagrada, a plus jedan kroz a na kvadrat minus četiri, plus jedan minus a na kvadrat kroz a na treći plus osam, zatvorena velika zagrada, podeljeno sa razlomak, gore jedan, dole zagrada a minus jedan zatvorena zagrada na kvadrat plus tri.",
+   "Jednako: velika zagrada, razlomak, gore a plus jedan, dole zagrada a minus dva zatvorena zagrada puta zagrada a plus dva zatvorena zagrada, plus razlomak, gore zagrada jedan minus a zatvorena zagrada puta zagrada jedan plus a zatvorena zagrada, dole zagrada a plus dva zatvorena zagrada puta zagrada a na kvadrat minus dva a plus četiri zatvorena zagrada, zatvorena velika zagrada, podeljeno sa razlomak, gore jedan, dole a na kvadrat minus dva a plus jedan plus tri.",
+   "Jednako: razlomak, gore zagrada a plus jedan zatvorena zagrada puta zagrada a na kvadrat minus dva a plus četiri zatvorena zagrada, plus zagrada jedan minus a zatvorena zagrada puta zagrada jedan plus a zatvorena zagrada puta zagrada a minus dva zatvorena zagrada, dole zagrada a minus dva zatvorena zagrada puta zagrada a plus dva zatvorena zagrada puta zagrada a na kvadrat minus dva a plus četiri zatvorena zagrada, sve puta zagrada a na kvadrat minus dva a plus četiri zatvorena zagrada.",
+   "Jednako: razlomak, gore zagrada a plus jedan zatvorena zagrada puta srednja zagrada, a na kvadrat minus dva a plus četiri, plus zagrada jedan minus a zatvorena zagrada puta zagrada a minus dva zatvorena zagrada, zatvorena srednja zagrada, dole prepiši, puta zagrada a na kvadrat minus dva a plus četiri zatvorena zagrada. Precrtaj a na kvadrat minus dva a plus četiri dole i pored razlomka.",
+   "Jednako: razlomak, gore zagrada a plus jedan zatvorena zagrada puta zagrada a na kvadrat minus dva a plus četiri plus a minus dva minus a na kvadrat plus dva a zatvorena zagrada, dole zagrada a minus dva zatvorena zagrada puta zagrada a plus dva zatvorena zagrada.",
+   "Jednako: razlomak, gore zagrada a plus jedan zatvorena zagrada puta zagrada a plus dva zatvorena zagrada, dole zagrada a minus dva zatvorena zagrada puta zagrada a plus dva zatvorena zagrada. Precrtaj a plus dva gore i dole.",
+   "Jednako a plus jedan kroz a minus dva. Uokviri.",
+   "Uslov: a različito od dva, a različito od minus dva."
+  ],
+  "imgs": [
+   "slike/2026-12-25-polinomi-2.png"
+  ]
+ },
+ {
+  "id": "2026-12-25-polinomi-3",
+  "group": "polinomi-25-12",
+  "created": 1798204549567,
+  "title": "3. 1 − 8/(a²−4)·((1 − (a²+4)/(4a)) : (1/a − 1/2))",
+  "lines": [
+   "1 − 8/(a²−4)·((1 − (a²+4)/(4a)) : (1/a − 1/2)) =",
+   "= 1 − 8/(a²−4)·((4a−a²−4)/(4a) : (2−a)/(2a))",
+   "= 1 − 8/(a²−4)·(−(a²−4a+4)/(4a)·2a/(−(a−2)))",
+   "= 1 − 8/((a−2)(a+2))·(a−2)²/(4a)·2a/(a−2)",
+   "= 1 − 8/((a−2)(a+2))·(a−2)/2",
+   "= 1 − 4/(a+2)",
+   "= (a+2−4)/(a+2)",
+   "= (a−2)/(a+2)",
+   "uslov: a ≠ 0, a ≠ 2, a ≠ −2"
+  ],
+  "say": [
+   "Tri. Jedan minus osam kroz a na kvadrat minus četiri, puta velika zagrada, zagrada jedan minus razlomak, gore a na kvadrat plus četiri, dole četiri a, zatvorena zagrada, podeljeno sa zagrada jedan kroz a minus jedan kroz dva zatvorena zagrada, zatvorena velika zagrada.",
+   "Jednako: jedan minus osam kroz a na kvadrat minus četiri, puta velika zagrada, razlomak, gore četiri a minus a na kvadrat minus četiri, dole četiri a, podeljeno sa razlomak, gore dva minus a, dole dva a, zatvorena velika zagrada.",
+   "Jednako: jedan minus osam kroz a na kvadrat minus četiri, puta velika zagrada, razlomak, gore minus zagrada a na kvadrat minus četiri a plus četiri zatvorena zagrada, dole četiri a, puta razlomak, gore dva a, dole minus zagrada a minus dva zatvorena zagrada, zatvorena velika zagrada.",
+   "Jednako: jedan minus razlomak, gore osam, dole zagrada a minus dva zatvorena zagrada puta zagrada a plus dva zatvorena zagrada, puta razlomak, gore zagrada a minus dva zatvorena zagrada na kvadrat, dole četiri a, puta razlomak, gore dva a, dole a minus dva. Precrtaj a minus dva i kvadrat. Precrtaj dva a i četiri a, ostaje dva dole.",
+   "Jednako: jedan minus razlomak, gore osam, dole zagrada a minus dva zatvorena zagrada puta zagrada a plus dva zatvorena zagrada, puta a minus dva kroz dva. Precrtaj a minus dva gore i dole. Precrtaj osam i dva, ostaje četiri gore.",
+   "Jednako jedan minus četiri kroz a plus dva.",
+   "Jednako: razlomak, gore a plus dva minus četiri, dole a plus dva.",
+   "Jednako a minus dva kroz a plus dva. Uokviri.",
+   "Uslov: a različito od nule, a različito od dva, a različito od minus dva."
+  ],
+  "imgs": [
+   "slike/2026-12-25-polinomi-3.png"
+  ]
+ },
+ {
+  "id": "2026-12-25-polinomi-4",
+  "group": "polinomi-25-12",
+  "created": 1798204549568,
+  "title": "4. (3 − (a+b)²/(ab))·(b/a − a/b) : (a³+b³)/(ab)",
+  "lines": [
+   "(3 − (a+b)²/(ab))·(b/a − a/b) : (a³+b³)/(ab) =",
+   "= (3ab − (a²+2ab+b²))/(ab)·(b²−a²)/(ab)·ab/(a³+b³)",
+   "= (−a²+ab−b²)/(ab)·(b−a)(b+a)/(ab)·ab/((a+b)(a²−ab+b²))",
+   "= −(a²−ab+b²)/(ab)·(b−a)(a+b)/(ab)·ab/((a+b)(a²−ab+b²))",
+   "= −(b−a)/(ab) = (a−b)/(ab)",
+   "za a = 3/10 i b = 6/5 = 12/10:",
+   "(a−b)/(ab) = (3/10 − 12/10)/(3/10·6/5) = (−9/10)/(18/50) = −9/10·50/18 = −5/2",
+   "uslov: a ≠ 0, b ≠ 0, a ≠ −b"
+  ],
+  "say": [
+   "Četiri. Velika zagrada, tri minus razlomak, gore zagrada a plus be zatvorena zagrada na kvadrat, dole a be, zatvorena velika zagrada, puta zagrada be kroz a minus a kroz be zatvorena zagrada, podeljeno sa razlomak, gore a na treći plus be na treći, dole a be.",
+   "Jednako: razlomak, gore tri a be minus zagrada a na kvadrat plus dva a be plus be na kvadrat zatvorena zagrada, dole a be, puta razlomak, gore be na kvadrat minus a na kvadrat, dole a be, puta razlomak, gore a be, dole a na treći plus be na treći.",
+   "Jednako: razlomak, gore minus a na kvadrat plus a be minus be na kvadrat, dole a be, puta razlomak, gore zagrada be minus a zatvorena zagrada puta zagrada be plus a zatvorena zagrada, dole a be, puta razlomak, gore a be, dole zagrada a plus be zatvorena zagrada puta zagrada a na kvadrat minus a be plus be na kvadrat zatvorena zagrada.",
+   "Jednako: razlomak, gore minus zagrada a na kvadrat minus a be plus be na kvadrat zatvorena zagrada, dole a be, puta razlomak, gore zagrada be minus a zatvorena zagrada puta zagrada a plus be zatvorena zagrada, dole a be, puta razlomak, gore a be, dole zagrada a plus be zatvorena zagrada puta zagrada a na kvadrat minus a be plus be na kvadrat zatvorena zagrada. Precrtaj a na kvadrat minus a be plus be na kvadrat gore i dole. Precrtaj a plus be gore i dole. Precrtaj a be gore i jedno a be dole.",
+   "Jednako: razlomak, gore minus zagrada be minus a zatvorena zagrada, dole a be, jednako razlomak, gore a minus be, dole a be. Uokviri.",
+   "Za a jednako tri kroz deset i be jednako šest kroz pet, jednako dvanaest kroz deset.",
+   "Razlomak, gore a minus be, dole a be, jednako dvojni razlomak, gore tri kroz deset minus dvanaest kroz deset, dole tri kroz deset puta šest kroz pet, jednako dvojni razlomak, gore minus devet kroz deset, dole osamnaest kroz pedeset, jednako minus devet kroz deset puta pedeset kroz osamnaest. Precrtaj devet i osamnaest, ostaje dva dole. Precrtaj deset i pedeset, ostaje pet gore. Jednako minus pet kroz dva. Uokviri.",
+   "Uslov: a različito od nule, be različito od nule, a različito od minus be."
+  ],
+  "imgs": [
+   "slike/2026-12-25-polinomi-4.png"
+  ]
  }
 ]
