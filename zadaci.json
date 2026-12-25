@@ -1570,5 +1570,38 @@
   "imgs": [
    "slike/2026-12-24-stepen-3.png"
   ]
+ },
+ {
+  "id": "2026-12-25-izraz-1",
+  "group": "izrazi-25-12-a",
+  "created": 1798204128529,
+  "title": "1. (x²/(x²−y²) − x²y/(x²+y²)·(x/(xy+y²) + y/(x²+xy))) : y/(x−y)",
+  "lines": [
+   "(x²/(x²−y²) − x²y/(x²+y²)·(x/(xy+y²) + y/(x²+xy))) : y/(x−y) =",
+   "= (x²/((x−y)(x+y)) − x²y/(x²+y²)·(x/(y(x+y)) + y/(x(x+y))))·(x−y)/y",
+   "= (x²/((x−y)(x+y)) − x²y/(x²+y²)·(x·x+y·y)/(xy(x+y)))·(x−y)/y",
+   "= (x²/((x−y)(x+y)) − x²y/(x²+y²)·(x²+y²)/(xy(x+y)))·(x−y)/y",
+   "= (x²/((x−y)(x+y)) − x/(x+y))·(x−y)/y",
+   "= (x² − x(x−y))/((x−y)(x+y))·(x−y)/y",
+   "= (x² − x² + xy)/((x−y)(x+y))·(x−y)/y",
+   "= xy/((x−y)(x+y))·(x−y)/y",
+   "= x/(x+y)",
+   "uslov: x ≠ 0, y ≠ 0, x ≠ y, x ≠ −y"
+  ],
+  "say": [
+   "Jedan. Uprostiti izraz. Velika zagrada, iks na kvadrat kroz iks na kvadrat minus ipsilon na kvadrat, minus iks na kvadrat ipsilon kroz iks na kvadrat plus ipsilon na kvadrat, puta zagrada, iks kroz iks ipsilon plus ipsilon na kvadrat, plus ipsilon kroz iks na kvadrat plus iks ipsilon, zatvorena zagrada, zatvorena velika zagrada, podeljeno sa ipsilon kroz iks minus ipsilon.",
+   "Jednako: velika zagrada, razlomak, gore iks na kvadrat, dole zagrada iks minus ipsilon zatvorena zagrada, puta zagrada iks plus ipsilon zatvorena zagrada, minus iks na kvadrat ipsilon kroz iks na kvadrat plus ipsilon na kvadrat, puta zagrada, razlomak, gore iks, dole ipsilon puta zagrada iks plus ipsilon zatvorena zagrada, plus razlomak, gore ipsilon, dole iks puta zagrada iks plus ipsilon zatvorena zagrada, zatvorena zagrada, zatvorena velika zagrada, puta iks minus ipsilon kroz ipsilon.",
+   "Jednako: velika zagrada, prvi razlomak prepiši, minus iks na kvadrat ipsilon kroz iks na kvadrat plus ipsilon na kvadrat, puta razlomak, gore iks puta iks plus ipsilon puta ipsilon, dole iks ipsilon puta zagrada iks plus ipsilon zatvorena zagrada, zatvorena velika zagrada, puta iks minus ipsilon kroz ipsilon.",
+   "Jednako: velika zagrada, prvi razlomak prepiši, minus iks na kvadrat ipsilon kroz iks na kvadrat plus ipsilon na kvadrat, puta razlomak, gore iks na kvadrat plus ipsilon na kvadrat, dole iks ipsilon puta zagrada iks plus ipsilon zatvorena zagrada, zatvorena velika zagrada, puta iks minus ipsilon kroz ipsilon. Precrtaj iks na kvadrat plus ipsilon na kvadrat gore i dole. Precrtaj iks na kvadrat i iks, ostaje iks gore. Precrtaj ipsilon gore i dole.",
+   "Jednako: velika zagrada, prvi razlomak prepiši, minus iks kroz iks plus ipsilon, zatvorena velika zagrada, puta iks minus ipsilon kroz ipsilon.",
+   "Jednako: razlomak, gore iks na kvadrat minus iks puta zagrada iks minus ipsilon zatvorena zagrada, dole zagrada iks minus ipsilon zatvorena zagrada, puta zagrada iks plus ipsilon zatvorena zagrada, puta iks minus ipsilon kroz ipsilon.",
+   "Jednako: razlomak, gore iks na kvadrat minus iks na kvadrat plus iks ipsilon, dole prepiši, puta iks minus ipsilon kroz ipsilon. Precrtaj iks na kvadrat i minus iks na kvadrat.",
+   "Jednako: razlomak, gore iks ipsilon, dole zagrada iks minus ipsilon zatvorena zagrada, puta zagrada iks plus ipsilon zatvorena zagrada, puta iks minus ipsilon kroz ipsilon. Precrtaj iks minus ipsilon gore i dole. Precrtaj ipsilon gore i dole.",
+   "Jednako iks kroz iks plus ipsilon. Uokviri.",
+   "Uslov: iks različito od nule, ipsilon različito od nule, iks različito od ipsilon, iks različito od minus ipsilon."
+  ],
+  "imgs": [
+   "slike/2026-12-25-izraz-1.png"
+  ]
  }
 ]
