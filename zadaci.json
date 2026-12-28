@@ -1866,15 +1866,27 @@
         ]
       },
       {
-        "title": "6. De Broljeva hipoteza (dopuna, nije iz sveske)",
+        "title": "6. Честично таласни дуализам – De Broljeva hipoteza",
         "lines": [
-          "λ = h / p = h / (m · v)",
-          "Elektron ubrzan razlikom potencijala U: λ = h / √(2 · mₑ · e · U)",
-          "Potvrda: Davisson–Germer (1927), difrakcija elektrona na niklu"
+          "Проучавање оптичких појава показало је дуалистичку природу светлости.",
+          "Луј де Брољ (1924): дуализам није особина само оптичких појава, већ универзално својство материје.",
+          "Импулс фотона: p_f = h/λ",
+          "Важи и за кретање електрона (или било које друге честице): p = h/λ",
+          "λ = h/p = h/(m·v)",
+          "Таласна дужина честице (де Брољева таласна дужина) једнака је количнику Планкове константе и интензитета импулса честице.",
+          "Релативистички: λ = hc / √(Eₖ(Eₖ + 2E₀)), E₀ = m₀c²",
+          "Нерелативистички: λ = h / √(2mEₖ)",
+          "Де Брољеви таласи нису електромагнетни таласи. Таласи материје представљају саму честицу.",
+          "Експерименти: Davisson i Germer (1927), дифракција електрона на кристалу никла; Tomson i Tartakovski (1927), дифракција кроз металну фолију."
         ],
         "say": [
-          "Šesta lekcija: de Broljeva hipoteza. Ovo nije iz sveske, dopunjeno je.",
-          "Svakoj čestici sa impulsom p pridružen je talas talasne dužine h kroz p."
+          "Šesta lekcija: de Broljeva hipoteza, ili česični talasni dualizam.",
+          "Louis de Broglie je 1924. pretpostavio da dualizam nije samo osobina svetlosti, nego univerzalno svojstvo materije.",
+          "Za foton je impuls p jednak h kroz lambda. Ista relacija važi i za elektron i za svaku česticu.",
+          "Talasna dužina čestice je h kroz p, a p je masa puta brzina.",
+          "Za relativističke brzine koristi se formula sa hc i energijom, a za nerelativističke h kroz koren iz dva m Ek.",
+          "De Broljevi talasi nisu elektromagnetni talasi. Predstavljaju samu česticu.",
+          "Eksperimentalno su potvrdili Davisson i Germer 1927. i Tomson i Tartakovski iste godine."
         ]
       }
     ]
