@@ -1805,7 +1805,12 @@
           "Eₙ = −(mₑ · e⁴) / (8ε₀² · h²) · 1/n² = −13,6 eV / n² (za n = 1: E₁ = −13,6 eV)",
           "Ukupna energija: E = Eₚ / 2, Eₖ = −Eₚ / 2",
           "Borov radijus (n = 1): r₀ ≈ 5,3 · 10⁻¹¹ m",
-          "Franck–Hertzov ogled: elektroni ubrzani naponom gube energiju u diskretnim iznosima."
+          "Franck–Hertzov ogled: elektroni ubrzani naponom gube energiju u diskretnim iznosima.",
+          "Izvod kvantovanja preko de Broljeve relacije:",
+          "Uslov stojećeg talasa: 2π·rₙ = n·λ",
+          "De Broljeva relacija: λ = h / (mₑ·vₙ)",
+          "Zamena: 2π·rₙ = n·h / (mₑ·vₙ), pa mₑ·vₙ·rₙ = n·h / 2π = n·ħ",
+          "Energija prelaza: h·f = |Eₙ − Eₘ|"
         ],
         "say": [
           "Druga lekcija: Borov model atoma.",
@@ -1813,7 +1818,10 @@
           "Poluprečnik je jednak en na kvadrat puta ... ha na kvadrat puta epsilon nula, kroz pi puta em puta e na kvadrat.",
           "Brzina je jednaka e na kvadrat kroz dva epsilon nula ha puta en. Za n jedan, oko dva i po puta deset na šestu metara u sekundi.",
           "Energija prvog nivoa je minus trinaest i po elektron-volti. Za n-ti nivo delimo sa en na kvadrat.",
-          "Franck-Hertzov ogled je potvrdio da su energetski nivoi diskretni."
+          "Franck-Hertzov ogled je potvrdio da su energetski nivoi diskretni.",
+          "Izvod kvantovanja: obim putanje dvaput pi puta er jednak je celom broju en puta lambda.",
+          "Ako ubacimo de Broljevu talasnu dužinu h kroz em puta ve, dobijamo em puta ve puta er jednako en puta ha s crtom.",
+          "Emisija ili apsorpcija fotona pri prelazu između nivoa en i em: ha puta ef jednako apsolutna vrednost energije En minus Em."
         ]
       },
       {
